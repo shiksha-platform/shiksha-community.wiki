@@ -1,3 +1,7 @@
+The vision of the attendance module is to enable entities in the school education system to capture their own presence or presence of other entities at a particular space and time. 
+
+The following sections detail the design of the core features for updating attendance of self or of other entities with an example of how these core features are implemented for the use case of the teacher to record her own attendance or daily class attendance of the students.
+
 - Overview of Use Cases
 - [Details of Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Use-Case-Details:--Attendance-Module)
 - Offline Use Cases

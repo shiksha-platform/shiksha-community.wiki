@@ -6,9 +6,7 @@
 
 ## PRDs
 - ### Modules
-  - #### [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
-  - #### My Teaching Module
-    - [Use Case Details](https://github.com/shiksha-platform/shiksha-community/wiki/Use-Case-Details:--Attendance-Module)
-    - [Offline Use Case](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases:-Attendance-Module)
+  - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
+  - My Teaching Module
 
 - ## Features

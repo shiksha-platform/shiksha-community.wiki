@@ -16,4 +16,4 @@
 - Features
 
 ## FAQs
-- [FAQs](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F-(Attendance-Module))
+- [FAQs-Offline Case ](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F-(Attendance-Module))

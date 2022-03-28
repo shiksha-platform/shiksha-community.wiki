@@ -1,6 +1,5 @@
 
-![shiksha](https://user-images.githubusercontent.com/56133783/160355662-5221eacf-6c17-4003-aaa0-6fe50132f5fd.png)
-
+![Group 3](https://user-images.githubusercontent.com/56133783/160356756-4cf89d63-2b32-4c21-bc65-61b439da1bdc.png)
 
 ## Home
 

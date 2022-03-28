@@ -1,7 +1,7 @@
 ## Home
 
 ## PRDs
-- [[User Details]]
+- [[Use Case Details: Attendance Module]]
 
 ## FAQs
 - [[FAQs]]

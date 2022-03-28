@@ -8,34 +8,31 @@ As a teacher, I select a class / period. I mark attendance for the students belo
 
 #### User Stories
 
-* User clicks on ‘My Classes’ on the home screen and then selects the allocated group / sub-group (eg: class / period) in which the entities are to be marked and clicks on attendance register (Wireframes - [Link 1](https://github.com/shiksha-platform/shiksha-platform.github.io/wiki/_new), Link 2, Link 3)
+* User clicks on ‘My Classes’ on the home screen and then selects the allocated class in which the entities are to be marked. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=772%3A14936), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=772%3A15578))
 
-* User clicks on the arrow to view previous or next days (Wireframes - Link - Previous Day, Link - Next Day)
+* User can click on ‘Timetable’ on 'My Classes' screen to select an allocated class period in which the entities are to be marked. (Links to be updated)
+
+* User views the summary of the class / period and clicks on 'Mark Attendance'. ([Link 1 - Class details](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=772%3A15905), [Link 2 - Class Period Details](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1999%3A46010))
  
-* User clicks on the tab with class name and views the overall details of the class (Wireframes - Link 1, Link 2)
+* User views a list of entities with their details in a particular order (eg: alphabetically) for whom attendance is to be updated. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1098%3A11314))
 
-* User clicks on the arrow against each student to view or edit the details. If the teacher clicks on 'See More', a detailed view of Student Details appears (Wireframes - Link 1, Link 2, Link 3)
+* User views the past attendance of each entity while marking attendance, horizontally scrollable till a particular period. 
 
-* User views a list of entities with their details in a particular order (eg: alphabetically) for whom attendance is to be updated. If the user clicks on the arrow against each entity, the user gets a pop-up with some student details. If the user clicks on the 'pen' icon, the user can edit the details for the selected entity (Wireframes - Link 1, Link 2, Link 3)
+* User updates the status of the entity by clicking on edit and tapping on the circles (eg: Present / Absent / Unmarked) for the enabled time period or slot at a particular frequency. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1123%3A10710))
 
-* User views the past attendance of each entity while marking attendance, horizontally scrollable till a particular period (Wireframes - Link 1, Link 2)
+* On the screen, user should be able to one-click mark attendance for all entities. Single click leads to switching between three states - Present, Absent & Unmarked. Long press opens a drawer with these three states to be marked.
 
-* On the screen, user should be able to one-click mark attendance for all entities (Wireframe- Link)
+* User can also search the name of the student in the attendance register to update attendance for particular entities.
 
-* User updates the status of the entity by tapping on the circles (eg: Present / Absent) for the enabled time period or slot at a particular frequency (eg: twice a day), When the user taps, a list of states appears to choose from (Wireframe - Link)
+* User clicks on each student to view or edit the details. If the teacher clicks on 'See More', a detailed view of Student Details appears.
 
-* User can also search the name of the student in the attendance register to update attendance for particular entities (Wireframe - Link)
+* After marking attendance for some / all entities, the user clicks on ‘Submit' to save the marked attendance. Marked attendance will be submitted automatically at the set time ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1123%3A10710))
 
-* After marking attendance for some / all entities, the user clicks on ‘Done' to save the marked attendance (Wireframe - Link)
-Marked attendance will be submitted automatically at the set time
+* User can also click on 'Mark All Present' to mark all entities in the selected group / sub-group at once. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1123%3A10710))
 
 #### Corner cases
 
-* Other teachers in a school can mark and edit attendance for other groups /  classes / periods that they are not allocated for a particular day / slot. 
-
-* They click on 'Mark Attendance' on classes screen and choose the class. This is only possible if the class teacher has not marked the attendance for her class on that particular day. The teacher can rename attendance & also select the class / group whose attendance needs to be marked (Wireframes - Link 1, Link 2, Link 3, Link 4, Link 5, Link 6, Link 7)
-
-* Users can also see who updated the attendance last and when if attendance for the selected group before the enabled time slot has already been marked - If the user clicks on 'Check & Mark again', the same attendance will be edited. If the user clicks on 'Create a New Attendance',  attendance for another time slot / shift will be taken (Wireframes - Link 1, Link - Check & Mark Again, Link - Create a new attendance) 
+* Other teachers in a school can mark and edit attendance for other groups /  classes / periods that they are not allocated for a particular day / slot. They can click on 'Choose another class' on 'My classes' screen to choose any other class in the school. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=772%3A15578), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=772%3A15011))
 
 * In case there is a missing detail for a particular entity, it should appear as 'Not entered' in the student list / attendance register
 

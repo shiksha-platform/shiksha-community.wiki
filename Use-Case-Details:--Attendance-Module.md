@@ -70,3 +70,121 @@ As a teacher, I select a class / period. I mark attendance for the students belo
 
 * State Admin - Can configure the submission cutoff time at which all attendance entries for a particular time period are submitted
 
+***
+
+### 2. Edit Attendance
+
+As a teacher, I can edit the marked attendance in the past so that I can maintain an updated record of my students’ attendance.
+
+#### User Stories
+
+* Post marking attendance, the user edits attendance (if enabled by the admin) through the same flow as marking attendance.
+
+* If enabled by admin, the user can also edit attendance marked in the past by navigating to that particular record that needs to be changed. The attendance is re-submitted and the reports are also updated accordingly.
+
+#### Corner Cases
+
+* The user will only be able to edit the attendance for that day till the submission time
+
+#### Admin functionalities
+
+* State Admin - Can configure if the past attendance can be edited by the user
+
+***
+
+### 3. View emoticons
+
+As a teacher, I can view emoticons against each student based on their past attendance patterns so that I can have one look and know the performance of each child in terms of attendance.
+
+#### User Stories
+
+* While marking attendance of other entities, the user sees emoticons against the entities based on past attendance pattern ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1098%3A11314))
+
+* User clicks on these emoticons to see what they stand for (including the logic)
+
+#### Corner Cases
+
+* There is no emoticon, if there is no account of past attendance for a particular entity
+
+#### Admin functionalities
+
+* State Admin - Can configure the emoticon logic at any time period for users to get a visual preview of good - bad performers
+
+***
+
+### 4. Summary Reports
+
+As a teacher, I can view summary reports so that I can make quick decisions regarding students' attendance in my class.
+
+#### User Stories
+
+* Post clicking on 'Submit' after marking attendance, the user views brief insights on overall attendance of the class on that day ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=767%3A8345))
+
+* Post viewing insights, the user can choose to view the full summary report for more data points.
+
+* Once attendance is submitted, the user downloads / shares a one-page summary report in .pdf & .jpeg formats.
+
+#### Corner Cases
+
+* If there is no storage space in the user’s phone to download the reports, the user is notified to clear up some storage space
+
+* If the attendance is edited by the user, the report is generated again according to the latest entries
+
+#### Admin functionalities
+
+* State Admin - Can configure the different formats in which the reports can be available
+
+* State Admin - Can configure the actions that can be taken on the available reports
+
+* State Admin - Can configure the addition / removal and visibility of the reports to different users
+
+* State Admin - Can configure the data points to be visible in the reports generated
+
+***
+
+### 5. Aggregated Reports
+
+As a teacher, I can view, share, compare and download aggregated reports on student attendance so that I can always refer to any past attendance data.
+
+#### User Stories
+
+* User clicks on 'See Full Report' post viewing the one-page summary report ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=767%3A8345))
+
+* User views the detailed report for that day with several other parameters regarding student attendance ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A4584))
+
+* User can share / download / compare the report.
+
+* If the user clicks on ‘Compare Report’, the user can choose what / who to compare the report with. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1211%3A11757))
+
+* User then views the comparison along with the original report. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A3925))
+
+* In order to look at aggregated reports, the user can also choose 'Reports' from attendance screen. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1123%3A10710))
+
+* User chooses the class for which the report needs to be viewed. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A2951))
+
+* When the user chooses a particular class, the summary report opens up within the accordion. The user can also select the type of report - Daily, Weekly or Monthly. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A3494), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A3637), [Link 3](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A3781))
+
+* The user can choose to view the full report. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=761%3A4584))
+
+#### Corner Cases
+
+* If there is no storage space in the user’s phone to download the reports, the user is notified to clear up some storage space
+
+* If the past attendance (if enabled by admin) is edited by the user, the reports for that day and month are generated again according to the latest entries
+
+#### Admin functionalities
+
+* State Admin - Can configure the different formats in which the reports can be available
+
+* State Admin - Can configure the actions that can be taken on the available reports
+
+* State Admin - Can configure the addition / removal and visibility of the reports to different users
+
+* State Admin - Can configure the data points to be visible in the reports generated
+
+***
+
+
+
+
+

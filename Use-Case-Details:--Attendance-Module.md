@@ -1,4 +1,4 @@
-# Details
+# Details of Use Cases
 
 ## A. Updating attendance for other entities
 
@@ -232,3 +232,72 @@ As a teacher, I can see the status of the message sent so that I can always chec
 #### Admin Functionalities
 
 * State Admin - Can configure the view access of message history (manual or triggered)
+
+***
+
+## B. Updating attendance for self
+
+### 1. Add Attendance
+
+As a user (teacher / mentor / monitor),  I am able to mark my location-tagged presence / absence so that I have a complete record of my attendance.
+
+#### User Stories
+
+* The user clicks on the profile icon on the home screen and chooses to mark present, absent or on special duty for the enabled time slot. If the user selects 'On Special Duty', the user chooses the exact duty. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A13066), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A13219), [Link 3 - Present Selected](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1204%3A12261), [Link 4 - Absent Selected](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1204%3A12440), [Link 5 - Special Duty Selected](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1205%3A11751), [Link 6 - Options for Special Duty](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1205%3A12036))
+
+* If the user chooses ‘Present / On Special Duty’, he / she tags his / her location and uploads image (dependent on admin configurations). ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1205%3A12215), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A12073), [Link 3](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A12091), [Link 4](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A12158))
+
+* Once the attendance is marked, there is a tick that appears on the profile icon. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A13392))
+
+* If no attendance is marked by the user, ‘Unmarked’ is sent at the time of submission
+
+* The attendance for the day can be edited by the user till it has been submitted 
+
+* Attendance is automatically submitted to the state at the set cutoff time. Unmarked attendance is submitted as ‘Unmarked’ at the submission time
+
+#### Corner Cases
+
+* The option to mark attendance should be disabled on holidays
+
+* If the user doesn’t consent for location access to the application, it gives an alert to the user that attendance can’t be marked if location isn’t allowed (in case the admin has enabled capturing locations)
+
+* If the user doesn’t consent for camera access to the application, it gives an alert to the user that attendance can’t be marked if camera access isn’t allowed (in case the admin has enabled capturing images)
+
+#### Admin functionality (configs)
+
+* State Admin - Can configure the user data
+
+* School Admin (w State Admin approval) - Can configure the user data
+
+* State Admin - Can configure the time period for which attendance is to be enabled (holiday calendar)
+
+* School Admin (w State Admin approval) - Can configure the time period for which attendance is to be enabled (holiday calendar)
+
+* State Admin - Can configure the frequency at which attendance is to be taken (twice a day, once a day etc.)
+
+* State Admin - Can configure if location needs to be captured
+
+* State Admin - Can configure the geo-coordinates for the users
+
+* State Admin - Can configure if image needs to be captured
+
+* State Admin - Can configure the types of leaves available for the teacher to mark
+
+* State Admin - Can configure the actions to be taken on leave marked by user
+
+* State Admin - Can configure the time at which the attendance is to be submitted
+
+* School Admin - Can edit the user’s attendance (in case a user was absent and had marked present)
+
+* State Admin - Can configure the logic for the case where marked location doesn’t match with the geo-coordinates
+
+****
+
+### 2. View Reports
+
+As a user (teacher / mentor / monitor),  I view / share / download my attendance report so that I can have a look at my attendance performance to analyse the same.
+
+#### User Stories
+
+* 
+

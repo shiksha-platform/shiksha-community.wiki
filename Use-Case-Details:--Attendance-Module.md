@@ -299,5 +299,20 @@ As a user (teacher / mentor / monitor),  I view / share / download my attendance
 
 #### User Stories
 
-* 
+* User clicks on the profile icon and clicks on 'Go to Profile'. User then chooses 'Attendance Report' and views a detailed report. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A13219), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A13474), [Link 3](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A12314))
 
+* User selects a particular day from the report and views the details of the attendance for that day. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1150%3A16257))
+
+#### Corner cases
+
+* If there is no storage space in the user’s phone to download the reports, the user is notified to clear up some storage space
+
+#### Admin functionality (configs)
+
+* State Admin - Can configure the addition / removal and visibility of the reports to different users
+
+* State Admin - Can configure the different formats in which the reports can be available
+
+* State Admin - Can configure the actions that can be taken on the available reports
+
+* State Admin - Can configure the data points to be visible in the reports generated

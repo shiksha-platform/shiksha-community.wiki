@@ -184,7 +184,51 @@ As a teacher, I can view, share, compare and download aggregated reports on stud
 
 ***
 
+### 6. Trigger Attendance Notifications
 
+As a teacher, I can send messages to parents regarding student attendance so that I can communicate with the parents regarding their child’s attendance. Automated notifications are also triggered for student attendance.
 
+#### User Stories
 
+* Post marking attendance, the user clicks on 'Send Message' on the summary report screen ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=851%3A2838))
 
+* User selects the students from the list who the message is to be sent to for the logic that appears at the top (set by the admin). User can also view the template for the particular logic for which the message is being sent. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=851%3A2418))
+
+* Automated notifications are sent to a set of entities through the available communication services based on a configurable logic
+
+#### Corner Cases
+
+* If there is no available communication service, the option to trigger notification is disabled.
+
+* If the attendance can be taken multiple times within a day (configured by the state), the option to trigger notifications should appear at the end of each session.
+
+#### Admin functionalities
+
+* State Admin - Can configure the logic for user-triggered notifications
+
+* State Admin - Can configure the types of communication services (eg: SMS / WhatsApp / Telegram) available for triggering notifications
+
+* State Admin - Can configure different logics and entities for automated notifications
+
+***
+
+### 7. View Message Status / History
+
+As a teacher, I can see the status of the message sent so that I can always check if the notifications have been received by my students’ parents.
+
+#### User Stories
+
+* While marking attendance, the user sees if a message (triggered by the user & automated) was sent to a student ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=851%3A2653), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1098%3A10677))
+
+* User clicks on the icons to view the exact message that was shared with the student. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=851%3A2734))
+
+* To view a summary of all the messages sent to a particular student, the user clicks on a particular student from 'Class Details' and views the student details. The user clicks on 'Message History' to view a trail of all messages shared in the past. The user can also toggle between day, week and month view of the same. On the month view, the user can click on any icon to view the messages shared on that particular day.  ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=772%3A15905), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1149%3A15328), [Link 3](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1149%3A14907), [Link 4](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1149%3A14995), [Link 5 - Month View](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1149%3A14701))
+
+* The user can click on any message to resend the same. In case the message was successful, the user can resend the same. If it was unsuccessful, the user can retry sending the same. ([Link 1](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1149%3A15113), [Link 2](https://www.figma.com/file/oFy6JKC4V0v1t26ZedMLd4/Shiksha-App-Dev-file?node-id=1149%3A15220))
+
+#### Corner Cases
+* If no notification has been sent, this option to see notification status is disabled
+
+#### Admin Functionalities
+
+* State Admin - Can configure the view access of message history (manual or triggered)

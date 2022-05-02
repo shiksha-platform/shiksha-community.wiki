@@ -27,8 +27,13 @@
 
 **6. Parent Engagement: Parents are being nudged regularly for their child’s attendance through notifications by the teacher; Teachers are also noticing if, when & what notifications were sent to the student while taking their attendance**
 * Number of clicks on ‘Send Message’
+* Number of clicks on ‘Send Another Message’
 * % of ‘good’ and ‘bad’ messages sent to students
-* Number of clicks on past SMS in the attendance register screen 
+* % of messages sent now and later to students
+* % of recurring notifications
+* Channel selected to send notifications
+* No. of clicks on 'Add another student'
+* Number of clicks on the message icon in the attendance register screen 
 
 **7. Teachers are regularly monitoring the status of these notifications**
 * Number of clicks on ‘Message History’

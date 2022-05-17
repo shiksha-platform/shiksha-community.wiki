@@ -12,5 +12,7 @@ The following sections detail the design of the core features for updating atten
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-&-Telemetry-Events---Attendance-Module)
   - [Qualitative Success Metrics](https://github.com/shiksha-platform/shiksha-community/wiki/Qualitative-Success-Metrics---Attendance-Module)
-- Notifications and Recommendations
+- Notifications, Recommendations and Rewards
   - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)
+  - [List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Rewards-in-Attendance-Module)
+

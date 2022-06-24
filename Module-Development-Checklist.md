@@ -13,3 +13,6 @@
 1. Define the pages for the module
 2. Plan and implement the micro and composite components, and any other reusable components
 3. Implement the frontend
+
+## Others
+1. Identify which are the other modules necessary for this module to work (eg: attendance will need school, students and classes)

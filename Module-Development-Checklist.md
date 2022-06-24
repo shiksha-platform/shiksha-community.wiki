@@ -1,9 +1,9 @@
 ## Planning
 1. PRD
--- Define value prop and behaviour of the module
--- Identify building blocks / widgets that need to be exposed by this module (eg: an attendance widget that will be used on the home page)
--- Identify which are the other modules necessary for this module to work (eg: attendance will need school, students and classes)
--- Identify which are the configuration options that the module will use (eg: in case of attendance, config for attendance days of week, config for semester start date)
+ - Define value prop and behaviour of the module
+ - Identify building blocks / widgets that need to be exposed by this module (eg: an attendance widget that will be used on the home page)
+ - Identify which are the other modules necessary for this module to work (eg: attendance will need school, students and classes)
+ - Identify which are the configuration options that the module will use (eg: in case of attendance, config for attendance days of week, config for semester start date)
 2. Schema Definition (if not defined by NDEAR)
 
 ## Backend
@@ -26,10 +26,10 @@
 ## Others
 1. Submit PR for module
 2. Test the module 
--- Get the module added to sandbox
--- Test module as a standalone webpage
--- PWA mode
--- Test module by embedding into a mobile app via webview
+ - Get the module added to sandbox
+ - Test module as a standalone webpage
+ - PWA mode
+ - Test module by embedding into a mobile app via webview
 3. Performance benchmarking
 4. Create / Update wiki pages for module (feature description, key design principles)
 

@@ -1,5 +1,3 @@
-# Quantitative Success Metrics & Telemetry Events
-
 ## A. Student Attendance
 
 **1. Teacher Time: Teacher has saved x minutes daily in taking attendance through the Shiksha Module**
@@ -13,7 +11,7 @@
 
 **3. X teachers are saving more time in marking attendance (eg: by using ‘Mark all Present’)**
 * Number of clicks on ‘Mark all Present’
-* Number of times a teacher filled all students' attendance individually (where ‘Mark all Present could have been used)
+* Number of times a teacher filled all students' attendance individually (where ‘Mark all Present' could have been used)
 
 **4. X teachers are using features that can give them a delightful experience of marking attendance**
 * Number of clicks on student card (or star / emoticon)
@@ -26,20 +24,17 @@
 * Time (in seconds) spent in looking at full report
 
 **6. Parent Engagement: Parents are being nudged regularly for their child’s attendance through notifications by the teacher; Teachers are also noticing if, when & what notifications were sent to the student while taking their attendance**
-* Number of clicks on ‘Send Message’
+* Number of clicks on ‘View Message Sent by Admin’
 * Number of clicks on ‘Send Another Message’
-* % of ‘good’ and ‘bad’ messages sent to students
 * % of messages sent now and later to students
-* % of recurring notifications
 * Channel selected to send notifications
-* No. of clicks on 'Add another student'
-* Number of clicks on the message icon in the attendance register screen 
 
 **7. Teachers are regularly monitoring the status of these notifications**
 * Number of clicks on ‘Message History’
 * Number of messages failed
 * Number of messages retried
 
+***
 
 ## B. Teacher Attendance
 

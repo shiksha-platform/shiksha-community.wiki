@@ -1,4 +1,4 @@
-Following rewards are earned by the teacher on specific actions / triggers:
+Following rewards can be earned by the teacher on specific actions / triggers:
 
 ### A. Student Attendance
 

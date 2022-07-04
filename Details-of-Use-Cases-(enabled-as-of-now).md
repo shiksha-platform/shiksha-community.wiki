@@ -34,36 +34,6 @@ As a teacher, I select a class. I mark attendance for the students belonging to 
 
 * If the attendance is not complete till cutoff time, incomplete attendance should be submitted with unmarked students labelled as ‘Not Marked’ for that date
 
-#### Admin functionality (configs)
-
-* State Admin - Can configure the student data
-
-* School Admin (w State Admin approval) - Can configure the student data
-
-* School Admin - Can configure the allocation of groups and sub-groups (classes & subjects) to a set of users (teachers) - timetable
-
-* School Admin - Can configure the creation & allocation of new groups 
-
-* State Admin - Can configure the frequency at which attendance is to be taken (twice a day, once a day, weekly, monthly, in case of subject - once per subject)
-
-* State Admin - Can configure the time period for which attendance is to be enabled (holiday calendar)
-
-* School Admin (w State Admin approval) - Can configure the time period for which attendance is to be enabled (holiday calendar)
-
-* State Admin - Can configure the level at which the attendance is to be taken for an entity (class or subject level for students, camp level for remedial lessons)
-
-* School Admin - Can configure the order in which the entities should appear on the attendance screen (According to roll number , Alphabetically)
-
-* State Admin - Can configure the types of statuses that can be updated while marking attendance
-
-* School Admin - Can configure the entity details that are visible on the attendance screen
-
-* State Admin - Can configure the default period for which past attendance is visible on the main attendance screen
-
-* State Admin - Can configure the maximum period for which past attendance is visible and can be scrolled from the main attendance screen
-
-* State Admin - Can configure the submission cutoff time at which all attendance entries for a particular time period are submitted
-
 ***
 
 ### 2. Edit Attendance
@@ -77,10 +47,6 @@ As a teacher, I can edit the marked attendance for the day before submission tim
 #### Corner Cases
 
 * The user will only be able to edit the attendance for the day till the submission time
-
-#### Admin functionalities
-
-* State Admin - Can configure if the attendance can be edited by the user before submission time
 
 ***
 
@@ -98,10 +64,6 @@ As a teacher, I can view emoticons against each student based on their past atte
 
 * There is no emoticon, if there is no account of past attendance for a particular entity
 
-#### Admin functionalities
-
-* State Admin - Can configure the emoticon logic at any time period for users to get a visual preview of good - bad performers
-
 ***
 
 ### 4. Summary Reports
@@ -117,16 +79,6 @@ As a teacher, I can view summary reports so that I can make quick decisions rega
 #### Corner Cases
 
 * If the attendance is edited by the user, the report is generated again according to the latest entries
-
-#### Admin functionalities
-
-* State Admin - Can configure the different formats in which the reports can be available
-
-* State Admin - Can configure the actions that can be taken on the available reports
-
-* State Admin - Can configure the addition / removal and visibility of the reports to different users
-
-* State Admin - Can configure the data points to be visible in the reports generated
 
 ***
 
@@ -156,16 +108,6 @@ As a teacher, I can view and compare aggregated reports on student attendance so
 
 * If the past attendance (if enabled by admin) is edited by the user, the reports for that day and month are generated again according to the latest entries
 
-#### Admin functionalities
-
-* State Admin - Can configure the different formats in which the reports can be available
-
-* State Admin - Can configure the actions that can be taken on the available reports
-
-* State Admin - Can configure the addition / removal and visibility of the reports to different users
-
-* State Admin - Can configure the data points to be visible in the reports generated
-
 ***
 
 ### 6. Trigger Attendance Notifications
@@ -190,14 +132,6 @@ The notification is automatically sent at the scheduled time
 #### Corner Cases
 
 * If there is no available communication service or template, the option to send message is disabled
-
-#### Admin functionalities
-
-* State Admin - Can configure the logic for user-triggered notifications
-
-* State Admin - Can configure the types of communication services (eg: SMS / WhatsApp / Telegram) available for triggering notifications
-
-* State Admin - Can configure different logics and entities for automated notifications
 
 ***
 
@@ -229,34 +163,6 @@ As a user (teacher / mentor / monitor),  I am able to mark my location-tagged pr
 
 * If the user doesn’t consent for camera access to the application, it gives an alert to the user that attendance can’t be marked if camera access isn’t allowed (in case the admin has enabled capturing images)
 
-#### Admin functionality (configs)
-
-* State Admin - Can configure the user data
-
-* School Admin (w State Admin approval) - Can configure the user data
-
-* State Admin - Can configure the time period for which attendance is to be enabled (holiday calendar)
-
-* School Admin (w State Admin approval) - Can configure the time period for which attendance is to be enabled (holiday calendar)
-
-* State Admin - Can configure the frequency at which attendance is to be taken (twice a day, once a day etc.)
-
-* State Admin - Can configure if location needs to be captured
-
-* State Admin - Can configure the geo-coordinates for the users
-
-* State Admin - Can configure if image needs to be captured
-
-* State Admin - Can configure the types of leaves available for the teacher to mark
-
-* State Admin - Can configure the actions to be taken on leave marked by user
-
-* State Admin - Can configure the time at which the attendance is to be submitted
-
-* School Admin - Can edit the user’s attendance (in case a user was absent and had marked present)
-
-* State Admin - Can configure the logic for the case where marked location doesn’t match with the geo-coordinates
-
 ****
 
 ### 2. Edit Attendance
@@ -271,10 +177,6 @@ As a teacher, I can edit the marked attendance for the day before submission tim
 
 * The user will only be able to edit the attendance for the day till the submission time
 
-#### Admin functionalities
-
-* State Admin - Can configure if the attendance can be edited by the user before submission time
-
 ***
 
 ### 3. View Reports
@@ -283,16 +185,6 @@ As a user (teacher / mentor / monitor),  I can view my attendance report so that
 
 #### User Stories
 
-* User clicks on the profile icon and clicks on 'Go to Profile'. User then chooses 'Attendance Report' and views a detailed report.
+* User clicks on the profile icon and clicks on 'Go to Profile'. User then chooses 'Attendance Report' and views a detailed report
 
-* User selects a particular month from the report and views the details of the attendance for that day.
-
-#### Admin functionality (configs)
-
-* State Admin - Can configure the addition / removal and visibility of the reports to different users
-
-* State Admin - Can configure the different formats in which the reports can be available
-
-* State Admin - Can configure the actions that can be taken on the available reports
-
-* State Admin - Can configure the data points to be visible in the reports generated
+* User selects a particular month from the report and views the details of the attendance for that day

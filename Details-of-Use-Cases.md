@@ -1,5 +1,3 @@
-# Details of Use Cases
-
 ## A. Updating attendance for other entities
 
 ### 1. Add Attendance

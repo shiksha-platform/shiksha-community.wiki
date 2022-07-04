@@ -16,4 +16,6 @@ The following sections detail the design of the core features for updating atten
 - Notifications & Rewards
   - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)
   - [Potential List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Potential-List-of-Rewards)
+- Use Cases (to be enabled later)
+  - [Overview]()
 

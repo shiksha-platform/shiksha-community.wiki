@@ -259,7 +259,25 @@ As a user (teacher / mentor / monitor),  I am able to mark my location-tagged pr
 
 ****
 
-### 2. View Reports
+### 2. Edit Attendance
+
+As a teacher, I can edit the marked attendance for the day before submission time so that I can maintain an updated record of my own attendance.
+
+#### User Stories
+
+* Post marking attendance, the user edits attendance (if enabled by the admin) through the same flow as marking attendance for the particular day.
+
+#### Corner Cases
+
+* The user will only be able to edit the attendance for the day till the submission time
+
+#### Admin functionalities
+
+* State Admin - Can configure if the attendance can be edited by the user before submission time
+
+***
+
+### 3. View Reports
 
 As a user (teacher / mentor / monitor),  I can view my attendance report so that I can have a look at my attendance performance to analyse the same.
 

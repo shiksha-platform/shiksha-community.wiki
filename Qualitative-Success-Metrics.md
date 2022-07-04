@@ -1,5 +1,3 @@
-# Qualitative Success Metrics
-
 A questionnaire can be created in order to take feedback from the users either personally during field visits or on the application once they have completed a flow of using the module.
 
 ## A. Student Attendance
@@ -17,6 +15,8 @@ A questionnaire can be created in order to take feedback from the users either p
 
 **2. Net Promoter Score**
 * On a scale of 1 to 4, how likely would you recommend using this feature to other teachers?
+
+***
 
 ## B. Teacher Attendance
 

@@ -1,12 +1,9 @@
-# Offline Use Cases
-
 Following is a list of use cases that can be enabled offline for the user (teacher):
 
 ## Student Attendance:
 1. If the user is using the application for the first time, he / she will need to have internet access in order to get the data (eg: student list) saved on a local server.
 1. The user sees list of classes allocated to the user and can also search for any other class in the school
-1. The user can also see the timetable and search for a class / teacher’s time table
-1. When a class / class period is selected, the respective details page opens up, with the last stored data. The student list is also populated for the class based on what was stored last
+1. When a class is selected, the respective details page opens up, with the last stored data. The student list is also populated for the class based on what was stored last
 1. Once the user clicks on ‘Mark Attendance’, the ‘view attendance’ page opens up, with locally stored data (according to last time when internet connection was available)
 1. The user can click on ‘edit’ and mark attendance for each student in the class which is stored locally.
 1. User can also ‘mark all present’ at once.

@@ -4,9 +4,9 @@ The vision of the attendance module is to enable entities in the school educatio
 
 The following sections detail the design of the core features for updating attendance of self or of other entities with an example of how these core features are implemented for the use case of the teacher to record her own attendance or daily class attendance of the students.
 
-- Use Cases
-  - Overview
-  - [Details of Use Cases (enabled as of now)](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now))
+- Use Cases (enabled as of now)
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now))
+  - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now))
 - Offline Use Cases
   - [Overview of Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases)
   - [FAQ: How will the offline use cases be implemented?](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F)

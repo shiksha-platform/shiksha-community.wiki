@@ -15,5 +15,5 @@ The following sections detail the design of the core features for updating atten
   - [Qualitative Success Metrics](https://github.com/shiksha-platform/shiksha-community/wiki/Qualitative-Success-Metrics)
 - Notifications, Recommendations and Rewards
   - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)
-  - [List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Rewards-in-Attendance-Module)
+  - [Potential List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Potential-List-of-Rewards)
 

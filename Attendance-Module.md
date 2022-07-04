@@ -11,7 +11,7 @@ The following sections detail the design of the core features for updating atten
   - [Overview of Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases:-Attendance-Module)
   - [FAQ: How will the offline use cases be implemented?](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F-(Attendance-Module))
 - Success Metrics
-  - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-&-Telemetry-Events---Attendance-Module)
+  - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events)
   - [Qualitative Success Metrics](https://github.com/shiksha-platform/shiksha-community/wiki/Qualitative-Success-Metrics---Attendance-Module)
 - Notifications, Recommendations and Rewards
   - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)

@@ -6,4 +6,4 @@
 
 ## PRDs
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
-  - [Notifications Module]()
+  - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)

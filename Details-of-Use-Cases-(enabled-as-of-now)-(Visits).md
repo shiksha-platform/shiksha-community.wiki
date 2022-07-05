@@ -70,7 +70,7 @@ As a user (mentor / monitor), I can select a particular visit made in the past (
 
 * User chooses a particular school from the list which is to be visited. The detailed page of the school appears
 
-* The user scrolls down on the school detail page and goes to 'Mentor Visit Details' where there is a list of allocated teachers to the mentor whose visits have been done in the past
+* The user scrolls down on the school detail page and goes to 'Past Visit Details' where there is a list of allocated teachers to the mentor whose visits have been done in the past
 
 * User chooses the teacher for whom the past visit details need to be shown
 

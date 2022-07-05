@@ -5,8 +5,8 @@ The vision of the attendance module is to enable entities in the school educatio
 The following sections detail the design of the core features for updating attendance of self or of other entities with an example of how these core features are implemented for the use case of the teacher to record her own attendance or daily class attendance of the students.
 
 - Use Cases (enabled as of now)
-  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now))
-  - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now))
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(Attendance))
+  - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(Attendance))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(enabled-as-of-now))
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events)

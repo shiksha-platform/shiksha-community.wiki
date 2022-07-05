@@ -7,6 +7,6 @@ The following document details the design of the core features for conducting ob
   - [Details]()
   - [Admin Configurations]()
 - Success Metrics
-  - [Quantitative Success Metrics & Telemetry Events]()
+  - Quantitative Success Metrics & Telemetry Events - *To be defined*
 - Use Cases (to be enabled later)
   - [Overview]()

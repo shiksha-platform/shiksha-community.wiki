@@ -1,0 +1,13 @@
+The vision of the notifications module is to enable the users (teacher / mentor / monitor) to view, send and receive different types of notifications - in-app, and through various other channels like SMS, WhatsApp, Email etc. so that they can quickly get notified or notify others about anything.
+
+The document details the design of the core features for viewing notifications inbox & outbox and sending notifications as part of the notifications module.
+
+- Use Cases (enabled as of now)
+  - [Overview]()
+  - [Details]()
+  - [Admin Configurations]()
+- Success Metrics
+  - [Quantitative Success Metrics & Telemetry Events]()
+- Use Cases (to be enabled later)
+  - [Overview]()
+  - [Admin Configurations]()

@@ -16,11 +16,11 @@ As a user (mentor / monitor), I view a list of schools which I need to visit. I 
 
 ### 2. View Recommendations
 
-As a user (mentor / monitor), I get recommendations for schools to be visited on priority based on parameters like those not covered in the last 2 months.
+As a user (mentor / monitor), I get recommendations for schools to be visited on priority based on parameters like those not covered in the past 1 / 2 / 3 months, based on the admin configuration.
 
 #### User Stories
 
-* User also views a list of recommended schools, which are the ones that have not been visited in the past 1 / 2 / 3 months
+* User also views a list of recommended schools, which are the ones that have not been visited in the past 1 / 2 / 3 months, based on the admin configuration
 
 * User can also sort / filter the schools according to district, block, last visited etc.
 

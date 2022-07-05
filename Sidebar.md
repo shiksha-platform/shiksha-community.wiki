@@ -5,8 +5,5 @@
 ## [Home](https://github.com/shiksha-platform/shiksha-community/wiki)
 
 ## PRDs
-- ### Modules
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
-  - My Teaching Module
-
-- ## Features
+  - [Notifications Module]()

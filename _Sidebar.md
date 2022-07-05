@@ -8,4 +8,4 @@
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
   - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)
   - [Assessments Module](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)
-  - [Visits Module]()
+  - [Visits Module](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module)

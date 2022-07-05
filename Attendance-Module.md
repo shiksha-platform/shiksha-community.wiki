@@ -18,5 +18,5 @@ The following sections detail the design of the core features for updating atten
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(to-be-enabled-later))
   - [Offline Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases)
   - [FAQ: How will the offline use cases be implemented?](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F)
-  - [Potential List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Potential-List-of-Rewards)
+  - [Potential List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Potential-List-of-Rewards-(Attendance))
 

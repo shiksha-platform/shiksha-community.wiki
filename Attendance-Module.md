@@ -8,16 +8,15 @@ The following sections detail the design of the core features for updating atten
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now))
   - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(enabled-as-of-now))
-- Offline Use Cases
-  - [Overview of Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases)
-  - [FAQ: How will the offline use cases be implemented?](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F)
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events)
   - [Qualitative Success Metrics](https://github.com/shiksha-platform/shiksha-community/wiki/Qualitative-Success-Metrics)
-- Notifications & Rewards
+- Notifications
   - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)
-  - [Potential List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Potential-List-of-Rewards)
 - Use Cases (to be enabled later)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(to-be-enabled-later))
+  - [Overview of Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases)
+  - [FAQ: How will the offline use cases be implemented?](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F)
+  - [Potential List of Rewards](https://github.com/shiksha-platform/shiksha-community/wiki/Potential-List-of-Rewards)
 

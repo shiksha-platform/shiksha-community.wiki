@@ -12,7 +12,7 @@ The following sections detail the design of the core features for updating atten
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events)
   - [Qualitative Success Metrics](https://github.com/shiksha-platform/shiksha-community/wiki/Qualitative-Success-Metrics)
 - Notifications
-  - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)
+  - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications-(Attendance))
 - Use Cases (to be enabled later)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Attendance))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(to-be-enabled-later)-(Attendance))

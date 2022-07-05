@@ -14,7 +14,7 @@ The following sections detail the design of the core features for updating atten
 - Notifications
   - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications)
 - Use Cases (to be enabled later)
-  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later))
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Attendance))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(to-be-enabled-later)-(Attendance))
   - [Offline Use Cases](https://github.com/shiksha-platform/shiksha-community/wiki/Offline-Use-Cases)
   - [FAQ: How will the offline use cases be implemented?](https://github.com/shiksha-platform/shiksha-community/wiki/FAQ:-How-will-the-offline-use-cases-be-implemented%3F)

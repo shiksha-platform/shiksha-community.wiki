@@ -42,7 +42,7 @@ As a user (mentor / monitor), I get recommendations for schools to be visited on
 
 * User chooses the teacher, class and subject to be observed in the school and then fills the questionnaire based on observations
 
-* Post submission of the questionnaire, the user can gets a confirmation and an option to start another visit followed by the same flow
+* Post submission of the questionnaire, the user gets a confirmation and an option to start another visit followed by the same flow
 
 ***
 

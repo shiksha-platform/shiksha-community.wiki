@@ -9,5 +9,4 @@ The document details the design of the core features for viewing notifications i
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events-(Notifications))
 - Use Cases (to be enabled later)
-  - [Overview]()
-  - [Admin Configurations]()
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Notifications))

@@ -1,0 +1,14 @@
+The vision of the assessment module is to enable the users in the school education system (teacher/ mentor/ state) to take student assessments (eg: quick tests, Formative / Weekly Assessments, Summative / Quarterly Assessments etc.) and visualize the learning journeys of the students.
+
+In order to view these learning records, the teachers would be required to input scores / performances (marks / percentage / grades) for their students at a given level for particular state-driven assessments.
+
+The following document details the design of the core features for taking student assessments, submitting assessment scores of students & viewing student learning reports.
+
+- Use Cases (enabled as of now)
+  - [Overview]()
+  - [Details]()
+  - [Admin Configurations]()
+- Success Metrics
+  - [Quantitative Success Metrics & Telemetry Events]()
+- Use Cases (to be enabled later)
+  - [Overview]()

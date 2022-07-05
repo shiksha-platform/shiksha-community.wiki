@@ -5,7 +5,7 @@ In order to view these learning records, the teachers would be required to input
 The following document details the design of the core features for taking student assessments, submitting assessment scores of students & viewing student learning reports.
 
 - Use Cases (enabled as of now)
-  - [Overview]()
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now)-(Assessments))
   - [Details]()
   - [Admin Configurations]()
 - Success Metrics

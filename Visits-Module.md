@@ -3,7 +3,7 @@ The vision & scope of the ‘My Visits’ module is to enable the user (mentor /
 The following document details the design of the core features for conducting observation visits to schools for mentoring / monitoring.
 
 - Use Cases (enabled as of now)
-  - [Overview]()
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now)-(Visits))
   - [Details]()
   - [Admin Configurations]()
 - Success Metrics

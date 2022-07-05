@@ -10,5 +10,7 @@ The following document details the design of the core features for taking studen
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(enabled-as-of-now)-(Assessments))
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events-(Assessments))
+- Notifications
+  - [List of Notifications]()
 - Use Cases (to be enabled later)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Assessments))

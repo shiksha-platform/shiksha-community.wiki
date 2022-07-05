@@ -3,7 +3,7 @@ The vision of the notifications module is to enable the users (teacher / mentor 
 The document details the design of the core features for viewing notifications inbox & outbox and sending notifications as part of the notifications module.
 
 - Use Cases (enabled as of now)
-  - [Overview]()
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now)-(Notifications))
   - [Details]()
   - [Admin Configurations]()
 - Success Metrics

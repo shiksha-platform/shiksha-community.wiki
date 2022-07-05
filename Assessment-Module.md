@@ -11,6 +11,6 @@ The following document details the design of the core features for taking studen
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events-(Assessments))
 - Notifications
-  - [List of Notifications]()
+  - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Notifications-(Assessment))
 - Use Cases (to be enabled later)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Assessments))

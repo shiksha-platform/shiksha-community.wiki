@@ -21,5 +21,3 @@ Here, the teacher would get an assessment template (eg: 10 questions in a final 
 **3. Sending triggers / updates regarding assessment performance**
 
 * **Trigger Assessment Notifications:** As a teacher, I can send messages to parents regarding student performance so that I can communicate with the parents regarding their child’s learning levels.
-
-* **View Notification Status:** As a teacher, I can see the status of the notifications sent so that I can always check if the notifications have been received by the receivers.

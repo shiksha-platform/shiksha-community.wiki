@@ -1,11 +1,15 @@
-## A. 
-1. X mentors are reviewing their progress and overall progress of the district/block mentors for tracking their progress
-Time (in seconds) spent in looking at home screen (Before clicking on the 'my visits')
-Number of clicks on district and block
-Time (in seconds) spent in looking at summary report
+**1. X mentors are reviewing their progress and overall progress of the district/block mentors for tracking their progress**
+* Time (in seconds) spent in looking at home screen (Before clicking on the 'my visits')
+* Number of clicks on district and block
+* Time (in seconds) spent in looking at summary report
 
-2. X mentors are using the recommended schools feature to start visit that can give them a delightful experience 
-Number of clicks on the schools from the recommended schools section 
+**2. X mentors are using the recommended schools feature to start visit that can give them a delightful experience **
+* Number of clicks on the schools from the recommended schools section 
+
+3. X mentors/monitors are using the teacher/school information in order to analyze the data quickly & comprehensively before starting a visit**
+* Time (in seconds) spent in looking at the school screen before starting a visit
+* Number of clicks on ‘See Full Report’
+* Time (in seconds) spent in looking at full repo
 
 
 3. X mentors are completing the visit of one school with an average of x minutes 

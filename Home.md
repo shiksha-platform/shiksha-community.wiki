@@ -1,12 +1,3 @@
-## What should this page contain?
-***
-* What is Shiksha?
-* What principles is Shiksha built on?
-* How can users engage with Shiksha?
-  * State departments
-  * Edtech partners
-  * Freelance engineers  
-
 ## About Shiksha
 Shiksha helps you create highly configurable, end-user experiences in education using NDEAR building blocks.
 

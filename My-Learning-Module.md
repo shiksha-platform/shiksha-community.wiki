@@ -5,7 +5,7 @@ The following document details the design of the core features for viewing train
 
 - Use Cases (enabled as of now)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now)-(My-Learning))
-  - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(Visits))
+  - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(My-Learning))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(enabled-as-of-now)-(My-Learning))
 - Success Metrics
   - Quantitative Success Metrics & Telemetry Events - *To be defined*

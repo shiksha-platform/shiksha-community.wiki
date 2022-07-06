@@ -8,7 +8,7 @@ As a teacher / mentor / monitor, I view a list of training courses, including as
 * User looks at their ongoing, assigned and completed courses with the progress of their courses in each category. They can also explore other courses.
 * Information on the course displays Title, Description, Source, Topic, Due Date, Language, Duration, Likes & Comments. It also shows the number of users who have completed the course.
 * User can also sort the courses based on their duration, popularity and due date. 
-* Once a course is clicked on, it shows the course content. User can begin the course. 
+* Once a course is clicked on, it shows the course content. User can begin the course. User can like, comment and share the course as well.
 * User can search for a specific training video by choosing filters like Source, Topic, Language, Duration.
 
 #### Corner Cases

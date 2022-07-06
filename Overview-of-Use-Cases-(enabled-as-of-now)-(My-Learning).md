@@ -1,4 +1,4 @@
-**1. Viewing Training Courses & Videos**
+**Viewing Training Courses & Videos**
 
 The vision of the 'Viewing Training Courses & Videos' feature is to enable entities (teacher/mentor/monitor) in the education ecosystem to view a list of training courses and videos, filterable according to different tags and sources to enhance their learning. With this module, the users can view assigned and unassigned courses and their progress. With this module, the admin can set a due date for the selected courses and assign them to different users based on the requirements. 
 

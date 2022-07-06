@@ -22,7 +22,7 @@ As a teacher / mentor / monitor, I view a list of videos, filterable according t
 * User clicks on ‘My Learning’ on the home screen, and then chooses to view training videos.
 * User looks at their ongoing and completed videos with the progress in each video. They can also explore other video.
 * Information on the video displays Title, Description, Source, Topic, Due Date, Language, Duration, Likes & Comments. It also shows the number of views.
-* User can also sort the courses based on their duration, popularity and due date. filter the courses based on their sources, topics, 
+* User can also sort the courses based on their duration, popularity and due date. 
 * Once a video is clicked on, it plays within the application. If the third-party application from which the video has been sourced exists in the user’s device, the user can also choose to open the video in that application itself.
 * User can search for a specific training video by choosing filters like Source, Topic, Language, Duration.
 

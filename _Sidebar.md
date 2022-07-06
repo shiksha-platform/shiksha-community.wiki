@@ -5,7 +5,6 @@
 ## [Home](https://github.com/shiksha-platform/shiksha-community/wiki)
 
 ## Functional Documentation
-  - Overview of Shiksha Personas
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
   - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)
   - [Assessments Module](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)

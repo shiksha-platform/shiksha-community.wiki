@@ -28,3 +28,12 @@ As a teacher / mentor / monitor, I view a list of videos, filterable according t
 
 #### Corner Cases
 * In case a particular course is not available with respect to the filters chosen, ‘No videos exist for your search’ will appear to the user.
+
+## View Training Record
+As a teacher / mentor / monitor, I view a record of completed & remaining training courses so that I am aware of what’s left and can plan them accordingly.
+
+#### User Stories
+* User clicks on ‘My Learning’ on the home screen, and then chooses to view training courses.
+* User looks at their ongoing, assigned and completed courses with the progress and due dates of their courses.
+* If the user is unable to complete the course in the time provided, the course appears as overdue. 
+

@@ -8,6 +8,6 @@ The vision of the 'Viewing Training Courses & Videos' feature is to enable entit
 
 * **View Training Videos:** As a user (teacher / mentor / monitor), I can also explore and access different videos from the sources and sort them based on the filters. I can also like, comment and share the video. 
 
-**2. Viewing Training Record **
+**2. Viewing Training Record**
 As a teacher / mentor / monitor, I view a record of completed & remaining training courses so that I am aware of what’s left and can plan them accordingly. I can also view my course progress on the course screen. If I don't take the course till the due date, it starts reflecting as an overdue course on my screen. 
 

@@ -1,4 +1,4 @@
-## View Training Courses and Videos
+## A. View Training Courses and Videos
 ### 1. View Training Courses
 
 As a teacher / mentor / monitor, I view a list of training courses, including assigned and unassigned, filterable according to different tags so that I can enhance my learning.
@@ -29,7 +29,7 @@ As a teacher / mentor / monitor, I view a list of videos, filterable according t
 #### Corner Cases
 * In case a particular course is not available with respect to the filters chosen, ‘No videos exist for your search’ will appear to the user.
 
-## View Training Record
+## B. View Training Record
 As a teacher / mentor / monitor, I view a record of completed & remaining training courses so that I am aware of what’s left and can plan them accordingly.
 
 #### User Stories

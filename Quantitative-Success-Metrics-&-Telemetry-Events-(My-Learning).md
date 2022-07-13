@@ -15,9 +15,10 @@
 * Clicks on share button
 * Clicks on a video thumbnail
 * Max chosen filter option
+* Max chosen filter option on advanced search
 * Max chosen sort option
 
-**4. X teachers / mentors / monitors are engaging with the course by liking / commenting and exploring comments**
+**4. X teachers / mentors / monitors are engaging with the course / video by liking / commenting and exploring comments**
 * Clicks on like button
 * Clicks on comment button
 * Time (in seconds) spent on the comments screen 

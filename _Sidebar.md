@@ -12,11 +12,12 @@
   - [Learning Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)
 
 ## Technical Documentation
-  - Tech. Architecture
-  - Glossary
-  - Sandbox
-  - Installation Guide
-  - Deployment process
+  - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
+  - [Tech. Architecture]()
+  - [Glossary]()
+  - [Sandbox](https://sandbox.shikshaplatform.io/)
+  - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
+  - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
 
 
 

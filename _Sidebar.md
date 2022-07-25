@@ -13,9 +13,14 @@
 
 ## Technical Documentation
   - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-  - [Tech Architecture](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
-  - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
-  - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
+  - [Tech Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+  - Frontend 
+     - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
+     - [Folder Structure](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
+  - Backend
+     - [Backend Design](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
+     - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
+     - [Schemas](https://github.com/shiksha-platform/backend/tree/main/schemas)
  -  [Deployed Link](https://sandbox.shikshaplatform.io/)
 
 

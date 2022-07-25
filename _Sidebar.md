@@ -13,11 +13,9 @@
 
 ## Technical Documentation
   - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-  - [Tech. Architecture]()
-  - [Glossary]()
+  - [Backend Architecture](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
   - [Sandbox](https://sandbox.shikshaplatform.io/)
   - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
   - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
-
 
 

@@ -9,3 +9,4 @@ Since Shiksha leverages NDEAR building blocks, this repository will contain Shik
 
 To know more about Shiksha:
 * [Context and Background](https://github.com/shiksha-platform/shiksha-community/wiki/Context-and-Background)
+* [What is Shiksha?](https://github.com/shiksha-platform/shiksha-community/wiki/what-is-shiksha)

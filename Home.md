@@ -6,3 +6,7 @@ Edtech in India has expanded exponentially since the onset of Covid in a fragmen
 Since Shiksha leverages NDEAR building blocks, this repository will contain Shiksha APIs that the frontend uses and adapters to connect to different NDEAR building blocks e.g. registries, telemetry, etc.
 
 ![Screenshot from 2022-03-28 14-05-00](https://user-images.githubusercontent.com/56133783/160359111-61dccfdb-10ff-46c5-92be-48c35335561a.png)
+
+## What is Shiksha?
+![Screenshot from 2022-07-26 12-20-20](https://user-images.githubusercontent.com/56133783/180944310-6aa9a24d-a6c4-4eea-b065-a6ef912d7cc7.png)
+

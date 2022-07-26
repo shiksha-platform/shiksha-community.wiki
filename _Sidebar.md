@@ -4,6 +4,8 @@
 
 ## [Home](https://github.com/shiksha-platform/shiksha-community/wiki)
 
+## [What is Shiksha?]
+
 ## Functional Documentation
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)   
   - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)

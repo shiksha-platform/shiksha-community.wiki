@@ -10,9 +10,9 @@
   - [Visits Module](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module)
   - [Learning Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)
 
-## Architecture 
+## Shiksha Architecture and Technical Documentation
   - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-  - [Tech Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+  - [Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
   - Frontend 
      - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
      - [Folder Structure](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
@@ -23,7 +23,8 @@
 
 ## Getting Started
   - [Installation](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-  - [Tech Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+  - [Architecture Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+  - [Shiksha Sandbox](https://sandbox.shikshaplatform.io/)
 
 ## Shiksha Roadmap
 

@@ -21,7 +21,12 @@
      - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
      - [Schemas](https://github.com/shiksha-platform/backend/tree/main/schemas)
 
+## Getting Started
+  - [Installation](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
+  - [Tech Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+
 ## Shiksha Roadmap
+
 
 
 

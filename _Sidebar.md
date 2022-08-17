@@ -3,10 +3,6 @@
 
 ## [Introduction to Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
 
-* [Context and Background](https://github.com/shiksha-platform/shiksha-community/wiki/Context-and-Background)
-* [What is Shiksha?](https://github.com/shiksha-platform/shiksha-community/wiki/What-is-Shiksha%3F)
-* [Why Shiksha?](https://github.com/shiksha-platform/shiksha-community/wiki/Why-Shiksha%3F)
-
 ## Shiksha Module Overview
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module) 
   - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)

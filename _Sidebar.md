@@ -12,7 +12,6 @@
 
 ## Architecture 
   - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-
   - [Tech Architecture](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
   - Frontend 
      - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
@@ -21,6 +20,8 @@
      - [Backend Design](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
      - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
      - [Schemas](https://github.com/shiksha-platform/backend/tree/main/schemas)
- -  [Deployed Link](https://sandbox.shikshaplatform.io/)
+
+## Shiksha Roadmap
+
 
 

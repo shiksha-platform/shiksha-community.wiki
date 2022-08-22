@@ -7,11 +7,11 @@ There are 5 key actors in the public education ecosystem who perform 30+ daily f
 Some examples of Shiksha Modules are:
 1. **Lesson Plans**: Teachers are able to access centrally curated lesson plans, worksheets and content videos and share these with students
 2. **Assessments**: Teachers or Mentors / Monitors can conduct spot assessments with ORF (oral reading fluency) integration to gauge learning levels of individual students
-3. **
+3. **My Visits**: Mentors and Monitors are able to view allocated school details, schedule inspection or mentoring visits, and record observations and teacher feedback
 
-Edtech in India has expanded exponentially since the onset of Covid in a fragmented offline universe of public schools. Public schools form the backbone of education in India and as the world came online there have been no trustworthy ways for the public school education system to leverage the power of this edtech growth. Shiksha's mission is to empower the public education systems with edtech products that have delightful and dependable end user experiences, are interoperable with NDEAR building blocks and easy to build on.
+Shiksha follows a layered architecture allowing for modularity and interoperability
+<img width="914" alt="image" src="https://user-images.githubusercontent.com/73831409/185858623-5f4642c7-792b-4eda-a492-dca2d3084182.png">
 
-Since Shiksha leverages NDEAR building blocks, this repository will contain Shiksha APIs that the frontend uses and adapters to connect to different NDEAR building blocks e.g. registries, telemetry, etc.
 
 To know more about Shiksha:
 * [Context and Background](https://github.com/shiksha-platform/shiksha-community/wiki/Context-and-Background)

@@ -13,14 +13,10 @@ Shiksha follows a layered architecture allowing for modularity and interoperabil
 <img width="914" alt="image" src="https://user-images.githubusercontent.com/73831409/185858623-5f4642c7-792b-4eda-a492-dca2d3084182.png">
 
 All Shiksha modules are conceptualised to adhere to NDEAR principles under the New Education Policy (NEP)
+
 1. **Completely open source**, ensuring transparency and vendor neutrality
 2. **Interoperable** via open APIs and standards to allow for content pieces from multiple sources
 3. **Minimal and reusable** to allow generalisation / contextualisation basis needs
 4. **Electronic registry compliant**, reference backend compatible with Sunbird registry and credentials for user data privacy
 
 <img width="525" alt="image" src="https://user-images.githubusercontent.com/73831409/185884045-bb559085-842d-4f4a-9f3a-e02f848700df.png">
-
-To know more about Shiksha:
-* [Context and Background](https://github.com/shiksha-platform/shiksha-community/wiki/Context-and-Background)
-* [Why Shiksha?](https://github.com/shiksha-platform/shiksha-community/wiki/Why-Shiksha%3F)
-* Development Process

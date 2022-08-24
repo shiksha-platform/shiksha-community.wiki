@@ -20,3 +20,8 @@ All Shiksha modules are conceptualised to adhere to NDEAR principles under the N
 4. **Electronic registry compliant**, reference backend compatible with Sunbird registry and credentials for user data privacy
 
 <img width="525" alt="image" src="https://user-images.githubusercontent.com/73831409/185884045-bb559085-842d-4f4a-9f3a-e02f848700df.png">
+
+## Learn more about Shiksha
+1. Problem areas and Shiksha's value propositions
+2. Shiksha development process
+3. Shiksha roadmap

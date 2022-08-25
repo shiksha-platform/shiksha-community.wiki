@@ -10,7 +10,7 @@ Some examples of Shiksha Modules are:
 3. **My Visits**: Mentors and Monitors are able to view allocated school details, schedule inspection or mentoring visits, and record observations and teacher feedback
 
 Shiksha follows a layered architecture allowing for modularity and interoperability
-<img width="914" alt="image" src="https://user-images.githubusercontent.com/73831409/185858623-5f4642c7-792b-4eda-a492-dca2d3084182.png">
+<img width="849" alt="image" src="https://user-images.githubusercontent.com/73831409/186626657-7a9d8f41-b4f8-4218-bcfc-914863b71831.png">
 
 All Shiksha modules are conceptualised to adhere to NDEAR principles under the New Education Policy (NEP)
 

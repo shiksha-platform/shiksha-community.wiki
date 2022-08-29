@@ -24,4 +24,4 @@ All Shiksha modules are conceptualised to adhere to NDEAR principles under the N
 ## Learn more about Shiksha
 1. [Shiksha's value proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
 2. Shiksha development process
-3. Shiksha roadmap
+3. [Shiksha roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)

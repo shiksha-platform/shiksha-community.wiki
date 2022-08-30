@@ -1,7 +1,12 @@
 
 ![Shiksha](https://user-images.githubusercontent.com/56133783/160356977-9ac42877-8551-4b95-9a97-0568e4e6b6a2.png)
 
-## [Introduction to Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
+## Introduction to Shiksha
+  - [About Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
+  - [Shiksha's Value Proposition] (https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
+  - [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
+
+## [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)
 
 ## Shiksha Module Overview
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module) 
@@ -25,8 +30,6 @@
   - [Installation](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
   - [Architecture Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
   - [Shiksha Sandbox](https://sandbox.shikshaplatform.io/)
-
-## [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
 
 
 

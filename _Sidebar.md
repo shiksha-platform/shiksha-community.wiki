@@ -26,7 +26,7 @@
   - [Architecture Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
   - [Shiksha Sandbox](https://sandbox.shikshaplatform.io/)
 
-## Shiksha Roadmap
+## [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
 
 
 

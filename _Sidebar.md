@@ -3,7 +3,7 @@
 
 ## Introduction to Shiksha
   - [About Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
-  - [Shiksha's Value Proposition] (https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
+  - [Shiksha's Value Proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
   - [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
 
 ## [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)

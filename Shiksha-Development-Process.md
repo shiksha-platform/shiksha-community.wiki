@@ -1,12 +1,10 @@
-# Shiksha Development Process
-
 A 9-step product lifecycle was followed for the ideation and development of Shiksha modules with user-centricity at its core. 
 
 <img width="1066" alt="image" src="https://user-images.githubusercontent.com/73831409/187252191-8ba77100-ef45-4794-907b-d409d6fe9a03.png">
 
 The first three stages established the foundation of the project by conducting intensive qualitative and quantitative user research. 
 
-## 1. **Preliminary Research: **
+# 1. Preliminary Research:
 
 The first step in the user research was to conduct preliminary research to identify different actors in the education ecosystem and understand their user personas and pain points. We laid down the following questions to come up with the appropriate resolutions:
 User Personas: 

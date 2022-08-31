@@ -9,7 +9,7 @@ The first three stages established the foundation of the project by conducting i
 The first step in the user research was to conduct preliminary research to identify different actors in the education ecosystem and understand their user personas and pain points. We laid down the following questions to come up with the appropriate resolutions:
 
 * User Personas: 
-> Who are they? 
+  * Who are they? 
 * * What are they supposed to do?
 * * What else do they wish to do?
 * * What are the main barriers for them in doing these activities?

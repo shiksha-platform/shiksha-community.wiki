@@ -29,7 +29,7 @@ To supplement our qualitative research from the ground, we surveyed 2500+ teache
 ![image](https://user-images.githubusercontent.com/106150459/187745516-8204c3d8-50ac-479c-9a58-df5f3544f73c.png)
 
 ## 4. On-ground MVPs:
-Post user research, some use cases were selected to conduct Some  MVP experiments with a few teachers on the ground to give a real product-like experience and figure out the features they wanted to use. This stage involved two steps:
+Post user research, some use cases were selected to conduct MVP experiments with a few teachers on the ground to give a real product-like experience and figure out the features they wanted to use. This stage involved two steps:
 
 * **Design:** The MVP was designed based on behavioural and tech hypotheses and was developed using micro-tech products such as Typeform, google form. Additionally, the user flows, user stories and Key performance indicators of the MVPs were also listed.
 

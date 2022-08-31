@@ -8,7 +8,7 @@
 
 ## [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)
 
-## Shiksha Module Overview
+## [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module) 
   - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)
   - [Assessments Module](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)

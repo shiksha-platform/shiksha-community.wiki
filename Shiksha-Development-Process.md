@@ -8,7 +8,7 @@ The first three stages established the foundation of the project by conducting i
 
 The first step in the user research was to conduct preliminary research to identify different actors in the education ecosystem and understand their user personas and pain points. We laid down the following questions to come up with the appropriate resolutions:
 
-* **User Personas: **
+* **User Personas:**
   * Who are they? 
   * What are they supposed to do?
   * What else do they wish to do?
@@ -27,6 +27,13 @@ As a next step, getting the identified value propositions validated from the gro
 ## 3. Quantitative Research:
 To supplement our qualitative research from the ground, we surveyed 2500+ teachers on the prioritized value propositions. The survey involved questions on the current state, their challenges, and the validity of user propositions based on the mock-ups. A sample of question in the survey is as below:
 ![image](https://user-images.githubusercontent.com/106150459/187745516-8204c3d8-50ac-479c-9a58-df5f3544f73c.png)
+
+## 4. On-ground MVPs:
+Post user research, some use cases were selected to conduct Some  MVP experiments with a few teachers on the ground to give a real product-like experience and figure out the features they wanted to use. This stage involved two steps:
+
+* **Design:** The MVP was designed based on behavioural and tech hypotheses and was developed using micro-tech products such as Typeform, google form. Additionally, the user flows, user stories and Key performance indicators of the MVPs were also listed.
+
+* **Execution:** Seven teachers were chosen to perform the most preferred use case from the survey. 
 
 
 

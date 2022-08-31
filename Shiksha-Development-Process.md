@@ -8,18 +8,18 @@ The first three stages established the foundation of the project by conducting i
 
 The first step in the user research was to conduct preliminary research to identify different actors in the education ecosystem and understand their user personas and pain points. We laid down the following questions to come up with the appropriate resolutions:
 
-* User Personas: 
+* **User Personas: **
   * Who are they? 
-* * What are they supposed to do?
-* * What else do they wish to do?
-* * What are the main barriers for them in doing these activities?
-* Lifecycle:
-* * What are their primary tasks?
-* * What is the frequency of each task?
-* * What is their emotion while doing each task?
-* Pain Points & Resolutions:
-* * What are the macro problems they face throughout the lifecycle?
-* * Which value proposition can be mapped against these identified issues? 
+  * What are they supposed to do?
+  * What else do they wish to do?
+  * What are the main barriers for them in doing these activities?
+* **Lifecycle:**
+  * What are their primary tasks?
+  * What is the frequency of each task?
+  * What is their emotion while doing each task?
+* **Pain Points & Resolutions:**
+  * What are the macro problems they face throughout the lifecycle?
+  * Which value proposition can be mapped against these identified issues? 
 
 ## 2. Qualitative Research:
 As a next step, getting the identified value propositions validated from the ground to gather feedback and add corner cases was essential. This step involved conducting focus group discussions with six teachers from two states that focused on each proposition's need, macro use cases and usability. 

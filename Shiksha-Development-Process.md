@@ -4,19 +4,20 @@ A 9-step product lifecycle was followed for the ideation and development of Shik
 
 The first three stages established the foundation of the project by conducting intensive qualitative and quantitative user research. 
 
-# 1. Preliminary Research:
+## 1. Preliminary Research:
 
 The first step in the user research was to conduct preliminary research to identify different actors in the education ecosystem and understand their user personas and pain points. We laid down the following questions to come up with the appropriate resolutions:
-User Personas: 
+
+* User Personas: 
 ·       Who are they? 
 ·       What are they supposed to do?
 ·       What else do they wish to do?
 ·       What are the main barriers for them in doing these activities?
-Lifecycle:
+* Lifecycle:
 ·       What are their primary tasks?
 ·       What is the frequency of each task?
 ·       What is their emotion while doing each task?
-Pain Points & Resolutions:
+* Pain Points & Resolutions:
 ·       What are the macro problems they face throughout the lifecycle?
 ·       Which value proposition can be mapped against these identified issues? 
 

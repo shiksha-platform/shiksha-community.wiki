@@ -20,17 +20,17 @@ The first step in the user research was to conduct preliminary research to ident
 * **Pain Points & Resolutions:**
   * What are the macro problems they face throughout the lifecycle?
   * Which value proposition can be mapped against these identified issues? 
-![image](https://user-images.githubusercontent.com/106150459/187774622-a6ebaa8e-a67b-4b14-ad1b-210148850903.png)
+![image](https://user-images.githubusercontent.com/106150459/187775375-58478a15-b0b1-4f1f-9d0a-586e43b454cd.png)
 
 
 ## 2. Qualitative Research:
 As a next step, getting the identified value propositions validated from the ground to gather feedback and add corner cases was essential. This step involved conducting focus group discussions with six teachers from two states that focused on each proposition's need, macro use cases and usability.
-![image](https://user-images.githubusercontent.com/106150459/187774327-073f5325-97ec-4faf-b470-841b752ae62a.png)
+![image](https://user-images.githubusercontent.com/106150459/187775406-c546e516-4adf-4ca4-8ca1-b71fd713f4d4.png)
  
 
 ## 3. Quantitative Research:
-To supplement our qualitative research from the ground, we surveyed 2500+ teachers on the prioritized value propositions. The survey involved questions on the current state, their challenges, and the validity of user propositions based on the mock-ups. A sample of question in the survey is as below:
-![image](https://user-images.githubusercontent.com/106150459/187774726-5dc8f51c-ab11-476f-b32d-51f1e1c526e3.png)
+To supplement our qualitative research from the ground, we surveyed 2500+ teachers on the prioritized value propositions. The survey involved questions on the current state, their challenges, and the validity of user propositions based on the mock-ups. 
+![image](https://user-images.githubusercontent.com/106150459/187775440-a720d0e2-ca05-4382-a418-bbc10a82e6e8.png)
 
 ## 4. On-ground MVPs:
 Post user research, some use cases were selected to conduct MVP experiments with a few teachers on the ground to give a real product-like experience and figure out the features they wanted to use. This stage involved two steps:
@@ -53,26 +53,19 @@ An information architecture covering the user persona, nouns & verbs and structu
 ## 6. PRD Detailing:
 
 A detailed PRD covering user stories, corner cases, admin configurations and other relevant details was created for each module to understand the functionalities. 
-![image](https://user-images.githubusercontent.com/106150459/187774862-f643f880-57b3-4ad6-98e3-9ae27a9f1f24.png)
+![image](https://user-images.githubusercontent.com/106150459/187775494-a90f2320-15ba-4740-95d2-4928571433f7.png)
 
 
 ## 7. Interaction Design:
 Based on the detailed PRD, interaction designs were built for all user stories. These designs covered the flow-wise engagement and information to be shown on each screen. 
-![image](https://user-images.githubusercontent.com/106150459/187771540-1ad0285c-fa6a-43fb-b552-b0b1c8e86305.png)
+![image](https://user-images.githubusercontent.com/106150459/187775529-921344d5-e1f9-47a1-8b02-d792e7718172.png)
 
 ## 8. Visual Design:
 The team reviewed the interaction designs developed in the last stage, and then visual designs were created. A well-documented visual design system was put into place to ensure that each visual design component was reusable.
-![image](https://user-images.githubusercontent.com/106150459/187774892-b0a1f5fe-828a-4f87-8351-33768533ee4f.png)
+![image](https://user-images.githubusercontent.com/106150459/187775566-eabeeb95-bdd6-49c8-8f40-024116f36488.png)
 
 ## 9. Live on Sandbox:
 After the whole process, the final visual designs and user stories were shared with the development team, which worked on developing the modules. These modules were deployed on the sandbox, and a demo was showcased to the internal team. These demos covered a working version of the visual design, integrated APIs and backend. 
 Sandbox link: https://sandbox.shikshaplatform.io/
-
-
-
-
-
-
-
 
 

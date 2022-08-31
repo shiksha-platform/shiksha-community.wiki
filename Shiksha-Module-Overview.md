@@ -4,6 +4,8 @@ Shiksha focuses on 5 key personas with 30+ daily needs in the education ecosyste
 Shiksha aims to develop 19 modules and 5 reference apps across the five user personas. However, the following 10 personas across 4 personas i.e. teacher, mentor, monitor and invigilator have been prioritized.
 
 ## 1. Attendance Module
+Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video 
+
 ## 2. Worksheet Module
 ## 3. Assessments Module
 ## 4. Notifications Module

@@ -35,6 +35,24 @@ Post user research, some use cases were selected to conduct MVP experiments with
 
 * **Execution:** Seven teachers were chosen to perform the most preferred use case from the survey. 
 
+Based on the preliminary findings, the following modules were identified with macro use cases that need to be enabled:
+![image](https://user-images.githubusercontent.com/106150459/187749930-ba0aa934-9fc9-4142-882a-ad47a35565ba.png)
+
+The product design process began after comprehensive user research and MVP testing. This process involved five steps, as laid down below.
+
+## 5. Information Architecture:
+
+## 6. PRD Detailing:
+
+## 7. Interaction Design:
+
+## 8. Visual Design:
+
+## 9. Live on Sandbox:
+
+
+
+
 
 
 

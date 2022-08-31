@@ -42,9 +42,19 @@ The product design process began after comprehensive user research and MVP testi
 
 ## 5. Information Architecture:
 
+An information architecture covering the user persona, nouns & verbs and structuring of the module/application was prepared for each user, i.e. teacher, mentor and monitor, based on the user research. Information architecture of teacher is given below: 
+
+![image](https://user-images.githubusercontent.com/106150459/187766731-400b833b-9de4-4101-8233-c4fd1e4b968d.png)
+
 ## 6. PRD Detailing:
 
+A detailed PRD covering user stories, corner cases, admin configurations and other relevant details was created for each module to understand the functionalities. 
+
 ## 7. Interaction Design:
+Based on the detailed PRD, interaction designs were built for all user stories. These designs covered the flow-wise engagement and information to be shown on each screen. 
+![image](https://user-images.githubusercontent.com/106150459/187771540-1ad0285c-fa6a-43fb-b552-b0b1c8e86305.png)
+
+
 
 ## 8. Visual Design:
 

@@ -10,12 +10,14 @@
 
 ## [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module) 
+  - [Worksheets Module](https://github.com/shiksha-platform/shiksha-community/wiki/Worksheets-Module)
   - [Notifications Module](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)
   - [Assessments Module](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)
   - [Visits Module](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module)
-  - [My Schools Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module)
+  - [Schools Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module)
   - [Learning Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)
-  - [My Profile Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)
+  - [Lesson Plan Module](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module)
+  - [Profile Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)
 
 ## Shiksha Architecture and Technical Documentation
   - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)

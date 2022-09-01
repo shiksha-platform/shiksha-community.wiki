@@ -1,4 +1,5 @@
-### 1. View Schools to be Visited
+### 1. View Service Book
+
 As a teacher / mentor / monitor, I view my service book including all the fields like Name, Designation, Qualification, Aadhaar, Name of School, Appointment date etc.
 
 #### User Stories
@@ -24,4 +25,4 @@ As a teacher / mentor / monitor, I view my past positions & transfers since the 
 * Following data points are visible in this section: Name of the Department / School / Institution, Designation, Cadre, Transfer Order Number, Period of Service (From & To), Date of Order, Place of Posting, Mode of Posting
 
 
-* ### 3. [Mark Self Attendance & View Reports](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(Attendance)#b-updating-attendance-for-self)
+### 3. [Mark Self Attendance & View Reports](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(Attendance)#b-updating-attendance-for-self)

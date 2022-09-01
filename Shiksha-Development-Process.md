@@ -4,7 +4,7 @@ A 9-step product lifecycle was followed for the ideation and development of Shik
 
 The first three stages established the foundation of the project by conducting intensive qualitative and quantitative user research. 
 
-Detailed persona-wise user research and MVP design and implementation collaterals: [Teacher](https://docs.google.com/spreadsheets/d/1HwLLZAnBSu2VOF4xQSOEwvKvbLuV60vFxSjjsLpdi0E/edit#gid=1073960947) | [Mentor](https://docs.google.com/spreadsheets/d/1dz2CrezgVZs-X6C84iafJFGsfxi1qFf_qH2jK6bCbTA/edit#gid=0) | [Monitor](https://docs.google.com/spreadsheets/d/1ZiyJtQyH-03Cgi-kKPG7LZ74OSgLdLgQmpSyf0kWBUM/edit?usp=sharing)
+**Detailed persona-wise user research and MVP design and implementation collaterals**: [Teacher](https://docs.google.com/spreadsheets/d/1HwLLZAnBSu2VOF4xQSOEwvKvbLuV60vFxSjjsLpdi0E/edit#gid=1073960947) | [Mentor](https://docs.google.com/spreadsheets/d/1dz2CrezgVZs-X6C84iafJFGsfxi1qFf_qH2jK6bCbTA/edit#gid=0) | [Monitor](https://docs.google.com/spreadsheets/d/1ZiyJtQyH-03Cgi-kKPG7LZ74OSgLdLgQmpSyf0kWBUM/edit?usp=sharing)
 
 ## 1. Preliminary Research:
 

@@ -1,6 +1,6 @@
-The vision & scope of the ‘My Learning’ module is to enable the users (teacher / mentor / monitor) to access different training courses and videos from various sources and view their progress.
+The vision of the profile module is to enable the users (teacher / mentor / monitor) to view different elements as part of their profile, like service book, past positions & transfers and a list of holidays. 
 
-The following document details the design of the core features for viewing training courses and videos as part of the learning module.
+The following document details the design of the core features of the module.
 
 - Use Cases (enabled as of now)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now)-(Profile))

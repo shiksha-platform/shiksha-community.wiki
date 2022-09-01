@@ -52,12 +52,13 @@ An information architecture covering the user persona, nouns & verbs and structu
 
 ![image](https://user-images.githubusercontent.com/106150459/187766731-400b833b-9de4-4101-8233-c4fd1e4b968d.png)
 
-[Persona-wise Information Architectures](https://drive.google.com/drive/folders/1zBdZ6-mqK5fpMsCdpTadF09NrPmDiYC1)
+**Persona-wise Information Architecture:** [Teacher](https://drive.google.com/drive/folders/1zBdZ6-mqK5fpMsCdpTadF09NrPmDiYC1) | [Mentor](https://drive.google.com/drive/folders/1zBdZ6-mqK5fpMsCdpTadF09NrPmDiYC1) | [Monitor](https://drive.google.com/drive/folders/1zBdZ6-mqK5fpMsCdpTadF09NrPmDiYC1)
 
 ## 6. PRD Detailing:
 
 A detailed PRD covering user stories, corner cases, admin configurations and other relevant details was created for each module to understand the functionalities. 
 ![image](https://user-images.githubusercontent.com/106150459/187775494-a90f2320-15ba-4740-95d2-4928571433f7.png)
+Module-wise detailed PRDs can be accessed here.
 
 
 ## 7. Interaction Design:

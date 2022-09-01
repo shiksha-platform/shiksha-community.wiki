@@ -1,0 +1,3 @@
+The vision & scope of the ‘My Visits’ module is to enable the user (mentor / monitor) in the school education system to view their schedule for the school visits with recommendations for specific schools based on certain parameters, start a visit to update the given questionnaire based on observations, view and share details for the same in order to streamline the entire mentoring / monitoring visit process and generate the maximum value out of it.
+
+The following document details the design of the core features for conducting observation visits to schools for mentoring / monitoring.

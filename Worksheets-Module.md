@@ -1,0 +1,1 @@
+The vision of the attendance module is

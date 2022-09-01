@@ -3,6 +3,7 @@
 As a teacher / mentor / monitor, I view my service book, including all the fields like Name, Designation, Qualification, Aadhaar, Name of School, Appointment date and other relevant details.
 
 **2. View Past Positions & Transfers** 
+
 As a teacher / mentor / monitor, I view my past positions & transfers since the date of my appointment in the service. 
 
 **3. Mark Self Attendance & View Reports**

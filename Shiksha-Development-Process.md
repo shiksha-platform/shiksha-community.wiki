@@ -2,7 +2,7 @@ A 9-step product lifecycle was followed for the ideation and development of Shik
 
 <img width="1066" alt="image" src="https://user-images.githubusercontent.com/73831409/187252191-8ba77100-ef45-4794-907b-d409d6fe9a03.png">
 
-The first three stages established the foundation of the project by conducting intensive qualitative and quantitative user research. The detailed user research can be accessed [here.](https://docs.google.com/spreadsheets/d/1lL8yDzTDUDnMgfOTj0ojX-_gNBbE_yqwn_pbNxejjy0/edit#gid=0)
+The first three stages established the foundation of the project by conducting intensive qualitative and quantitative user research. 
 
 ## 1. Preliminary Research:
 
@@ -41,6 +41,8 @@ Post user research, some use cases were selected to conduct MVP experiments with
 
 Based on the preliminary findings, the following modules were identified with macro use cases that need to be enabled:
 ![image](https://user-images.githubusercontent.com/106150459/187749930-ba0aa934-9fc9-4142-882a-ad47a35565ba.png)
+
+The detailed persona-wise user research and MVP design and implementation collaterals can be accessed [here.](https://docs.google.com/spreadsheets/d/1lL8yDzTDUDnMgfOTj0ojX-_gNBbE_yqwn_pbNxejjy0/edit#gid=0)
 
 The product design process began after comprehensive user research and MVP testing. This process involved five steps, as laid down below.
 

@@ -10,8 +10,8 @@ Below are the modules on which the notification module is dependent:
 ## Flow
 1. The user when logs in to the notification module, comes at the homepage of the notification module where he can see the day-wise history of the firebase notifications he has received. 
     **To receive history of the In-app notifications, user needs to provide the things mentioned below**
+![image](https://user-images.githubusercontent.com/92802576/185602238-8914cba4-12d8-4187-b00f-328e8a298763.png)
 
-![](![image](https://user-images.githubusercontent.com/92802576/185602238-8914cba4-12d8-4187-b00f-328e8a298763.png))
      - userId
      - provider
      - startDate
@@ -26,10 +26,10 @@ Below are the modules on which the notification module is dependent:
 ![image](https://user-images.githubusercontent.com/92802576/185602876-712648aa-1ddc-49f0-98a8-23a41aa42bb2.png)
 
 
-   - Token for the current user
-   - Limit and Filters if required
+     - Token for the current user
+     - Limit and Filters if required
 
-3. User can create notification from the homepage screen, where the create notification button is provide at the bottom
+3. User can create notification from the homepage screen, where the create notification button is provided at the bottom
 
    - User needs to have a class list coupled with groupId (from class API)
    - User needs to select the module on which the events and the templates will be dependent (config dependent)

@@ -8,27 +8,27 @@ Shiksha aims to develop 19 modules and 5 reference apps across the five user per
  [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Technical Documentation | Repo | Demo Video 
 
 ## 2. Worksheet Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Worksheets-Module) | Technical Documentation | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Worksheets-Module) | Technical Documentation | Repo | Demo Video
 
 ## 3. Assessments Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module) | Technical Documentation | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module) | Technical Documentation | Repo | Demo Video
 
 ## 4. Notifications Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module) | [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Notifications)) | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module) | [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Notifications)) | Repo | Demo Video
 
 ## 5. Learning Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Lesson-Plan)) | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Lesson-Plan)) | Repo | Demo Video
 
 ## 6. Lesson Plan Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module) | Technical Documentation | Repo | Demo Video 
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module) | Technical Documentation | Repo | Demo Video 
 
 ## 7. Schools Module
-Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module) | Technical Documentation | Repo | Demo Video
+[Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module) | Technical Documentation | Repo | Demo Video
 
 ## 8. Visits Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video
 
 ## 9. Profile Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Profile)) | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Profile)) | Repo | Demo Video
 
 The interaction designs of all modules can be accessed [here.](https://docs.google.com/spreadsheets/d/18tImwj0plcYVnBOm2_ja_60KlPdoN-m69jKn6GKTY_M/edit#gid=0)

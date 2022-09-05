@@ -20,11 +20,12 @@ Below are the modules on which the notification module is dependent
 
 ![image](https://user-images.githubusercontent.com/92802576/185750812-556c6858-8bb2-4d6c-8633-0e88cff995fe.png)
 
-**There are mainly four sections in the after the Attendance Report where all the relevant details are provided**
-- 1. Personal Details
-- 2. Employment Details
-- 3. Past Positions and Transfer History 
-- 4. Contact Details
+There are mainly four sections in the after the Attendance Report where all the relevant details are provided
+
+1. Personal Details
+2. Employment Details
+3. Past Positions and Transfer History 
+4. Contact Details
 
 By clicking on the see more button, the user can see the particular section on a separate page.
 

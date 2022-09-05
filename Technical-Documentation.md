@@ -1,6 +1,6 @@
 # Notification
 ### Dependent Modules
-Below are the modules on which the notification module is dependent
+Below are the modules on which the notification module is dependent:
 1. Attendance
 2. Student
 

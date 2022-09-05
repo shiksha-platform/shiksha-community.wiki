@@ -25,9 +25,9 @@ Usability Study | [Product Detailing Requirement](https://github.com/shiksha-pla
 Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module)| Technical Documentation | Repo | Demo Video
 
 ## 8. Visits Module
-Usability Study |[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video
 
 ## 9. Profile Module
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| Technical Documentation | Repo | Demo Video
 
-The interaction designs of all modules can be accessed here. 
+The interaction designs of all modules can be accessed [here.](https://docs.google.com/spreadsheets/d/18tImwj0plcYVnBOm2_ja_60KlPdoN-m69jKn6GKTY_M/edit#gid=0)

@@ -7,27 +7,27 @@ Shiksha aims to develop 19 modules and 5 reference apps across the five user per
 Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video 
 
 ## 2. Worksheet Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Worksheets-Module)(https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Worksheets-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 3. Assessments Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)(https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 4. Notifications Module
-Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 5. Learning Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)(https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 6. Lesson Plan Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module)(https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video 
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video 
 
 ## 7. Schools Module
-Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 8. Visits Module
-Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study |[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 9. Profile Module
-Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| Interaction Design | Visual Design | Technical Documentation | Repo | Demo Video
 
 ## 10. Reports Module

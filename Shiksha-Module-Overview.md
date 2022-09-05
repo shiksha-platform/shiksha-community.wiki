@@ -14,7 +14,7 @@ Usability Study | [Product Detailing Requirement](https://github.com/shiksha-pla
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Assessment-Module)| Technical Documentation | Repo | Demo Video
 
 ## 4. Notifications Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)| Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Notifications))n | Repo | Demo Video
 
 ## 5. Learning Module
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| Technical Documentation | Repo | Demo Video

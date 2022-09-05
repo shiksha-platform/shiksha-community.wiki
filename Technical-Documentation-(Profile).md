@@ -11,9 +11,7 @@ Below are the modules on which the notification module is dependent
 4. User Details and Contact Details
 
 ## Flow
-1. The user when logs in to the MyProfile module, comes at the homepage of the MyProfile module where they can see the user details. 
-
-There are mainly four sections where all the relevant details are provided:
+1. The user when logs in to the My Profile module, comes at the homepage of the My Profile module where they can see the user details. There are mainly four sections where all the relevant details are provided:
 
 * Personal Details
 * Employment Details
@@ -25,7 +23,8 @@ By clicking on the see more button, the user can see the particular section on a
 ![image](https://user-images.githubusercontent.com/92802576/185751070-33ec70b8-2c99-4690-9b90-debc2bae1f2b.png)
 
 
-2. The user can mark the attendance directly by pressing the "Mark Attendance" button. The user can see his month wise attendance report as well by clicking on the Attendance Report button**
+2. The user can mark the attendance directly by pressing the "Mark Attendance" button. The user can see his month wise attendance report as well by clicking on the Attendance Report button.
+
 ![image](https://user-images.githubusercontent.com/92802576/185750660-0c1dcc12-5fd1-45ca-be1b-f007c4ab6a97.png)
 
 

@@ -1,4 +1,4 @@
-Following is a list of admin configurations that have been enabled as part of the notifications module. There is an admin console for the state / school admins in order to own & manage these configurations:
+Following is a list of admin configurations that have been enabled as part of the worksheets module. There is an admin console for the state / school admins in order to own & manage these configurations:
 
 * Can configure the sources from which questions should appear
 * Can configure the filters that will be applicable to questions

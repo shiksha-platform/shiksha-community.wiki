@@ -1,16 +1,16 @@
-# Notification
-### Dependent Modules
+## Dependent Modules
 Below are the modules on which the notification module is dependent:
 1. Attendance
 2. Student
 
-### Prerequisites
+## Prerequisites
 1. Token for the teacher in the database to fetch the notifications
 2. Firebase Registration
 
-### Flow
+## Flow
 1. The user when logs in to the notification module, comes at the homepage of the notification module where he can see the day-wise history of the firebase notifications he has received. 
     **To receive history of the In-app notifications, user needs to provide the below things**
+
 ![image](https://user-images.githubusercontent.com/92802576/185602238-8914cba4-12d8-4187-b00f-328e8a298763.png)
 
 - 1. userId

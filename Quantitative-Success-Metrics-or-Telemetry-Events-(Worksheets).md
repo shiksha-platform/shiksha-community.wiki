@@ -38,7 +38,7 @@
 * Clicks on ‘Share’ once a worksheet is created
 * Clicks on ‘Download’ once a worksheet is created
 
-**8. X teachers are saving the worksheets that they created as draft while Y teachers are publishing them for everybody to use **
+**8. X teachers are saving the worksheets that they created as draft while Y teachers are publishing them for everybody to use**
 * Clicks on ’Save as Draft’
 * Clicks on ‘Publish’
 * Clicks on each template shared

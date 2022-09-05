@@ -17,7 +17,7 @@ Usability Study | [Product Detailing Requirement](https://github.com/shiksha-pla
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Notifications))| Repo | Demo Video
 
 ## 5. Learning Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Lesson-Plan)) | Repo | Demo Video
 
 ## 6. Lesson Plan Module
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module)| Technical Documentation | Repo | Demo Video 
@@ -29,6 +29,6 @@ Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-pl
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video
 
 ## 9. Profile Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| [Technical Documentation (Profile)](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Profile))| Repo | Demo Video
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Profile))| Repo | Demo Video
 
 The interaction designs of all modules can be accessed [here.](https://docs.google.com/spreadsheets/d/18tImwj0plcYVnBOm2_ja_60KlPdoN-m69jKn6GKTY_M/edit#gid=0)

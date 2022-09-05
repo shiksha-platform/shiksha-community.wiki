@@ -60,7 +60,7 @@ An information architecture covering the user persona, nouns & verbs and structu
 
 A detailed PRD covering user stories, corner cases, admin configurations and other relevant details was created for each module to understand the functionalities. 
 ![image](https://user-images.githubusercontent.com/106150459/187775494-a90f2320-15ba-4740-95d2-4928571433f7.png)
-Module-wise detailed PRDs can be accessed [here.]((https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview))
+Module-wise detailed PRDs can be accessed [here.](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)
 
 ## 7. Interaction Design:
 Based on the detailed PRD, interaction designs were built for all user stories. These designs covered the flow-wise engagement and information to be shown on each screen. 

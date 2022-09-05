@@ -11,10 +11,11 @@ Below are the modules on which the notification module is dependent
 4. User Details and Contact Details
 
 ## Flow
-1. The user when logs in to the MyProfile module, comes at the homepage of the MyProfile module where he can see the below parts
-    **The user can see his details and the job role and he can mark his attendance directly by pressing the "Mark Attendance" button**
+1. The user when logs in to the MyProfile module, comes at the homepage of the MyProfile module where they can see the following:
 
 ![image](https://user-images.githubusercontent.com/92802576/185750660-0c1dcc12-5fd1-45ca-be1b-f007c4ab6a97.png)
+
+The user can see his details and the job role and he can mark his attendance directly by pressing the "Mark Attendance" button
 
 **The user can see his month wise attendance report as well by clicking on the Attendance Report button**
 

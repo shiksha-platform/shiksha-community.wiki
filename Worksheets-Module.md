@@ -1,1 +1,1 @@
-The vision of the attendance module is
+The vision of the worksheet module is

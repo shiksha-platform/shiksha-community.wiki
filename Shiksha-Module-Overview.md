@@ -20,10 +20,10 @@ Usability Study | [Product Detailing Requirement](https://github.com/shiksha-pla
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Learning-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Lesson-Plan)) | Repo | Demo Video
 
 ## 6. Lesson Plan Module
-Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module)| Technical Documentation | Repo | Demo Video 
+Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module) | Technical Documentation | Repo | Demo Video 
 
 ## 7. Schools Module
-Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module)| Technical Documentation | Repo | Demo Video
+Usability Study | [Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module) | Technical Documentation | Repo | Demo Video
 
 ## 8. Visits Module
 Usability Study | [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video

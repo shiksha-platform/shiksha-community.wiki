@@ -23,9 +23,12 @@
   - [Profile Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)
 
 ## Getting Started
-  -   - [Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
-  - Frontend 
+  -   [Architecture Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+  - Frontend
+     - [Frontend Architecture Walkthrough Video](https://drive.google.com/file/d/1jwTYGH9QWxsFH_0_mMgo3dI50tZRsUGT/view)  
      - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
+       - [Application](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Host-Application)
+       - [Module](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Feature-Module)
      - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
      - [Folder Structure](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
   - Backend

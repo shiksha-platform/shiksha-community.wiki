@@ -1,4 +1,4 @@
-### About Shiksha
+1. [About Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
 
 ## 2. Shiksha's Value Proposition
 [Shiksha's value proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)

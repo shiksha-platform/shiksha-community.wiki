@@ -31,4 +31,7 @@ Shiksha aims to develop 19 modules and 5 reference apps across the five user per
 ## 9. Profile Module
 [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Profile)) | Repo | Demo Video
 
-The interaction designs of all modules can be accessed [here.](https://docs.google.com/spreadsheets/d/18tImwj0plcYVnBOm2_ja_60KlPdoN-m69jKn6GKTY_M/edit#gid=0)
+Additionally, the interaction design and API documentation is provided here:
+     - [Interaction Designs](https://docs.google.com/spreadsheets/d/18tImwj0plcYVnBOm2_ja_60KlPdoN-m69jKn6GKTY_M/edit#gid=0)
+     - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
+

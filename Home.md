@@ -21,8 +21,14 @@ All Shiksha modules are conceptualised to adhere to NDEAR principles under the N
 
 <img width="525" alt="image" src="https://user-images.githubusercontent.com/73831409/185884045-bb559085-842d-4f4a-9f3a-e02f848700df.png">
 
-## Learn more about Shiksha
-1. [Shiksha's value proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
+## Features & Roadmap
+1. [Shiksha's Value Proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
 2. [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)
 3. [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
 4. [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)
+
+## Quickstart
+5. [Getting Started](https://github.com/shiksha-platform/shiksha-community/wiki/Getting-Started)
+6. [Demo & Screenshots](https://github.com/shiksha-platform/shiksha-community/wiki/Demo-&-Screenshots)
+7. [Development Guide](https://github.com/shiksha-platform/shiksha-community/wiki/Development-Guide)
+8. Shiksha Community

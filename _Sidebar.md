@@ -5,6 +5,10 @@
   - [About Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
   - [Shiksha's Value Proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
   - [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)
+  - [Demo & Screenshots](https://github.com/shiksha-platform/shiksha-community/wiki/Demo-&-Screenshots)
+  - [Getting Started](https://github.com/shiksha-platform/shiksha-community/wiki/Getting-Started)
+  - [Development Guide](https://github.com/shiksha-platform/shiksha-community/wiki/Development-Guide)
+  - Shiksha Community
   - [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
 
 ## [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)

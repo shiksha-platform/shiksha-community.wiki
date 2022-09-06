@@ -28,7 +28,7 @@ All Shiksha modules are conceptualised to adhere to NDEAR principles under the N
 4. [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)
 
 ## Quickstart
-5. [Getting Started](https://github.com/shiksha-platform/shiksha-community/wiki/Getting-Started)
-6. [Demo & Screenshots](https://github.com/shiksha-platform/shiksha-community/wiki/Demo-&-Screenshots)
-7. [Development Guide](https://github.com/shiksha-platform/shiksha-community/wiki/Development-Guide)
-8. Shiksha Community
+1. [Getting Started](https://github.com/shiksha-platform/shiksha-community/wiki/Getting-Started)
+2. [Demo & Screenshots](https://github.com/shiksha-platform/shiksha-community/wiki/Demo-&-Screenshots)
+3. [Development Guide](https://github.com/shiksha-platform/shiksha-community/wiki/Development-Guide)
+4. Shiksha Community

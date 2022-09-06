@@ -3,10 +3,9 @@
 
 ## Introduction to Shiksha
   - [About Shiksha](https://github.com/shiksha-platform/shiksha-community/wiki)
-  - [Shiksha's Value Proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions)
+  - [Shiksha's Value Proposition](https://github.com/shiksha-platform/shiksha-community/wiki/Stakeholder-Value-Propositions
+  - [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)
   - [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
-
-## [Shiksha Development Process](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Development-Process)
 
 ## [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)
   - [Attendance Module](https://github.com/shiksha-platform/shiksha-community/wiki/Attendance-Module) 

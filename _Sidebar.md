@@ -22,10 +22,10 @@
   - [Lesson Plan Module](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module)
   - [Profile Module](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)
 
-## Shiksha Architecture and Technical Documentation
-  - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-  - [Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
+## Getting Started
+  -   - [Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
   - Frontend 
+     - [Terminologies](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
      - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
      - [Folder Structure](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
   - Backend

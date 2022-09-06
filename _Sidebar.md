@@ -42,7 +42,9 @@
    - [Architecture](https://github.com/shiksha-platform/shiksha-community/wiki/Admin-Console-Architecture)
    - [Installation Guide](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
    
-  
+  ## Contributing to Shiksha
+   - Contributor Guidelines
+   - [Shiksha Community Thread](https://github.com/shiksha-platform/shiksha-community/discussions/59)
    
 
 

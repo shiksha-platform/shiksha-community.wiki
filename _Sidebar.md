@@ -30,16 +30,14 @@
        - [Application](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Host-Application)
        - [Module](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Feature-Module)
      - [Installation Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Getting-Started)
-     - [Folder Structure](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
+     - [Deployment Guide](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Folder-Structure)
   - Backend
+     - [Backend Architecture](Architecture)
      - [Backend Design](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
+     - [Installation Guide](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
+     - [Deployment Guide](https://github.com/shiksha-platform/backend-v2/wiki/Shiksha-Backend-Design)
      - [API documentation](https://sandbox.shikshaplatform.io/api/swagger-docs/#/)
      - [Schemas](https://github.com/shiksha-platform/backend/tree/main/schemas)
-
-## Getting Started
-  - [Installation](https://github.com/shiksha-platform/frontend-modulefederation/wiki)
-  - [Architecture Overview](https://github.com/shiksha-platform/frontend-modulefederation/wiki/Tech-Architecture)
-  - [Shiksha Sandbox](https://sandbox.shikshaplatform.io/)
 
 
 

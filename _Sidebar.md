@@ -8,7 +8,7 @@
   - [Demo & Screenshots](https://github.com/shiksha-platform/shiksha-community/wiki/Demo-&-Screenshots)
   - [Getting Started](https://github.com/shiksha-platform/shiksha-community/wiki/Getting-Started)
   - [Development Guide](https://github.com/shiksha-platform/shiksha-community/wiki/Development-Guide)
-  - Shiksha Community
+  - [https://github.com/shiksha-platform/shiksha-community/discussions/59](Shiksha Community Thread)
   - [Shiksha Roadmap](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Roadmap)
 
 ## [Shiksha Module Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Shiksha-Module-Overview)

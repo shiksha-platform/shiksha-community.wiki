@@ -1,4 +1,4 @@
-### 1. Viewing, curating and sharing worksheets for practice & assessments
+### A. Viewing, curating and sharing worksheets for practice & assessments
 
 The vision of the worksheet module is to enable entities (teacher / mentor) in the education ecosystem to view, create, download and share worksheets with other entities for practice and assessments.
 

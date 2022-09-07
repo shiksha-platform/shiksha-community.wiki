@@ -28,11 +28,11 @@ As a teacher, I select a class. I mark attendance for the students belonging to 
 
 * Other teachers in a school can mark and edit attendance for other classes that they are not allocated for a particular day. They can click on 'Choose another class' on 'My classes' screen to choose any other class in the school. 
 
-* In case there is a missing detail for a particular entity, it should appear as 'Not entered' in the student list / attendance register
+* In case there is a missing detail for a particular entity, it should appear as 'Not entered' in the student list / attendance register.
 
-* If there is no past attendance, the horizontal scroll is disabled
+* If there is no past attendance, the horizontal scroll is disabled.
 
-* If the attendance is not complete till cutoff time, incomplete attendance should be submitted with unmarked students labelled as ‘Not Marked’ for that date
+* If the attendance is not complete till cutoff time, incomplete attendance should be submitted with unmarked students labelled as ‘Not Marked’ for that date.
 
 ***
 
@@ -56,13 +56,13 @@ As a teacher, I can view summary reports so that I can make quick decisions rega
 
 #### User Stories
 
-* Post clicking on 'Submit' after marking attendance, the user views brief insights on overall attendance of the class on that day, including overall attendance in the class and a summary of students with 100% attendance
+* Post clicking on 'Submit' after marking attendance, the user views brief insights on overall attendance of the class on that day, including overall attendance in the class and a summary of students with 100% attendance.
 
 * Post viewing insights, the user can choose to view the full summary report for more data points.
 
 #### Corner Cases
 
-* If the attendance is edited by the user, the report is generated again according to the latest entries
+* If the attendance is edited by the user, the report is generated again according to the latest entries.
 
 ***
 
@@ -72,25 +72,19 @@ As a teacher, I can view and compare aggregated reports on student attendance so
 
 #### User Stories
 
-* User clicks on 'See Full Report' post viewing the one-page summary report 
+* User clicks on 'See Full Report' post viewing the one-page summary report.
 
-* User views the detailed report for that day with several other parameters regarding student attendance
+* In order to look at aggregated reports, the user can also choose 'Reports' from attendance screen.
 
-* If the user clicks on ‘Compare Report’, the user can choose what / who to compare the report with (with previous week / month)
+* User chooses the class for which the report needs to be viewed.
 
-* User then views the comparison along with the original report
+* When the user chooses a particular class, the summary report opens up within the accordion. The user can also select the type of report - Weekly or Monthly.
 
-* In order to look at aggregated reports, the user can also choose 'Reports' from attendance screen
-
-* User chooses the class for which the report needs to be viewed
-
-* When the user chooses a particular class, the summary report opens up within the accordion. The user can also select the type of report - Daily, Weekly or Monthly
-
-* The user can choose to view the full report
+* The user can choose to view the full report.
 
 #### Corner Cases
 
-* If the past attendance (if enabled by admin) is edited by the user, the reports for that day and month are generated again according to the latest entries
+* If the past attendance (if enabled by admin) is edited by the user, the reports for that day and month are generated again according to the latest entries.
 
 ***
 
@@ -100,22 +94,20 @@ As a teacher, I can view messages (being sent by admin) & send messages to paren
 
 #### User Stories
 
-* Post marking attendance, the user can view messages being sent by admin to the students of her class. The user clicks on 'View Messages being sent by admin' on the summary report screen to view the same
-
-* User can also choose to send a message to students / parents on their own related to attendance by clicking on 'Send Another Message'
+* Post marking attendance, User can choose to send a message to students / parents on their own related to attendance by clicking on 'Send Another Message'.
 
 * A screen appears where the user enters the class to which the notification has to be sent, module, event trigger and channel through which the notification is being sent.
 
-* A template appears based on the chosen module, event trigger and channel along with a recipient list (which gets auto-populated basis the event trigger)
+* A template appears based on the chosen module, event trigger and channel along with a recipient list (which gets auto-populated basis the event trigger).
 
-* If the user clicks on ‘Review & Send now’, a summary is shown to confirm the notification being sent. The user can then click on 'Send Message' to send it to the recipients
+* If the user clicks on ‘Review & Send now’, a summary is shown to confirm the notification being sent. The user can then click on 'Send Message' to send it to the recipients.
 
 * If the user chooses to schedule a notification by clicking on ‘Send later’, he / she chooses the date, month and time for the notification.
-The notification is automatically sent at the scheduled time 
+The notification is automatically sent at the scheduled time.
 
 #### Corner Cases
 
-* If there is no available communication service or template, the option to send message is disabled
+* If there is no available communication service or template, the option to send message is disabled.
 
 ***
 
@@ -133,19 +125,17 @@ As a user (teacher / mentor / monitor),  I am able to mark my location-tagged pr
 
 * Once the attendance is marked, a tick that appears on the profile icon. 
 
-* If no attendance is marked by the user, ‘Unmarked’ is sent at the time of submission
+* If no attendance is marked by the user, ‘Unmarked’ is sent at the time of submission.
 
-* The attendance for the day can be edited by the user till it has been submitted 
+* The attendance for the day can be edited by the user till it has been submitted.
 
-* Attendance is automatically submitted to the state at the set cutoff time. Unmarked attendance is submitted as ‘Unmarked’ at the submission time
+* Attendance is automatically submitted to the state at the set cutoff time. Unmarked attendance is submitted as ‘Unmarked’ at the submission time.
 
 #### Corner Cases
 
-* The option to mark attendance should be disabled on holidays
+* If the user doesn’t consent for location access to the application, it gives an alert to the user that attendance can’t be marked if location isn’t allowed (in case the admin has enabled capturing locations).
 
-* If the user doesn’t consent for location access to the application, it gives an alert to the user that attendance can’t be marked if location isn’t allowed (in case the admin has enabled capturing locations)
-
-* If the user doesn’t consent for camera access to the application, it gives an alert to the user that attendance can’t be marked if camera access isn’t allowed (in case the admin has enabled capturing images)
+* If the user doesn’t consent for camera access to the application, it gives an alert to the user that attendance can’t be marked if camera access isn’t allowed (in case the admin has enabled capturing images).
 
 ****
 
@@ -159,7 +149,7 @@ As a teacher, I can edit the marked attendance for the day before submission tim
 
 #### Corner Cases
 
-* The user will only be able to edit the attendance for the day till the submission time
+* The user will only be able to edit the attendance for the day till the submission time.
 
 ***
 
@@ -169,6 +159,6 @@ As a user (teacher / mentor / monitor),  I can view my attendance report so that
 
 #### User Stories
 
-* User clicks on the profile icon and clicks on 'Go to Profile'. User then chooses 'Attendance Report' and views a detailed report
+* User clicks on the profile icon and clicks on 'Go to Profile'. User then chooses 'Attendance Report' and views a detailed report.
 
-* User selects a particular month from the report and views the details of the attendance for that day
+* User selects a particular month from the report and views the details of the attendance for that day.

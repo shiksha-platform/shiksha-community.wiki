@@ -49,23 +49,8 @@ As a teacher, I can edit the marked attendance for the day before submission tim
 * The user will only be able to edit the attendance for the day till the submission time.
 
 ***
-### 3. View emoticons
 
-As a teacher, I can view emoticons against each student based on their past attendance patterns so that I can have one look and know the performance of each child in terms of attendance.
-
-#### User Stories
-
-* While marking attendance of other entities, the user sees emoticons against the entities based on past attendance pattern (currently only enabled for 100% attendance of the student in the past week)
-
-* User clicks on these emoticons to see what they stand for
-
-#### Corner Cases
-
-* There is no emoticon, if there is no account of past attendance for a particular entity
-
-***
-
-### 4. Summary Reports
+### 3. Summary Reports
 
 As a teacher, I can view summary reports so that I can make quick decisions regarding students' attendance in my class.
 
@@ -81,7 +66,7 @@ As a teacher, I can view summary reports so that I can make quick decisions rega
 
 ***
 
-### 5. Aggregated Reports
+### 4. Aggregated Reports
 
 As a teacher, I can view and compare aggregated reports on student attendance so that I can always refer to any past attendance data.
 
@@ -109,7 +94,7 @@ As a teacher, I can view and compare aggregated reports on student attendance so
 
 ***
 
-### 6. Trigger Attendance Notifications
+### 5. Trigger Attendance Notifications
 
 As a teacher, I can view messages (being sent by admin) & send messages to parents regarding student attendance so that I can communicate with the parents regarding their child’s attendance.
 

@@ -2,9 +2,9 @@
 
 The vision of the worksheet module is to enable entities (teacher / mentor) in the education ecosystem to view, create, download and share worksheets with other entities for practice and assessments.
 
-**1. View Questions**
+**1. View Worksheets**
 
-As a user (teacher), I view the questions (from different sources like Diksha, Khan Academy, Pratham, etc.) which I can filter by learning attributes, such as grade, subject, topic, chapter).  
+As a user (teacher), I view the worksheets uploaded by different users of the application. The worksheet has questions from different sources (Diksha, for now) which I can filter by learning attributes, such as grade, subject, topic, chapter.  
 
 **2. Create a worksheet**
 

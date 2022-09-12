@@ -15,7 +15,8 @@
 
 ### 1. Likes on Published Worksheet:
 * **Trigger** - When someone likes a worksheet
-* **Content** - Reminder: If one like is there: 
+* **Content** 
+              - Reminder: If one like is there: 
                 - <X> liked your worksheet <Y>.
                 - <X> ने आपकी वर्कशीट <Y> को लाइक किया।
 

@@ -4,7 +4,6 @@ Following is a list of admin configurations that have been enabled as part of th
 * Can configure the target for mentors / monitors at a frequency (monthly)
 * Can configure the questions for the ODK questionnaire - any types of questions can be added: MCQ, Image, Location, Rating, Subjective etc.
 * Can map the questionnaire to particular users (mentors / monitors)
-* Can configure the data points to be visible in summary statistics
 * Can choose which parameters are applicable for starting the visit
 * Can configure till when will the school be considered as visited and a green tick will appear on it
 

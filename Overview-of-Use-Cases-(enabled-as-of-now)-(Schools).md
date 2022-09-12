@@ -1,10 +1,10 @@
 **1. Viewing Administrative Details**
 
-As a teacher / mentor / monitor, I select a school and view administrative details, i.e. address, medium, board number of teachers, students (boys & girls), school image and headmaster details.
+As a mentor / monitor, I select a school and view administrative details, i.e. address, medium, board number of teachers, students (boys & girls), school image and headmaster details.
 
 **2. Viewing Academic Details**
 
-As a teacher / mentor / monitor, I select a school and view academic details like grade-wise attendance and assessments reports so that I can assess the academic quality of the school and give feedback based on it. 
+As a mentor / monitor, I select a school and view academic details like grade-wise attendance and assessments reports so that I can assess the academic quality of the school and give feedback based on it. 
 
 **3. Viewing Past Visit Details**
 

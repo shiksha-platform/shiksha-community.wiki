@@ -13,4 +13,4 @@ The following document details the design of the core features for viewing & sha
 - Notifications
   - List of Notifications - *To be defined*
 - Use Cases (to be enabled later)
-  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Schools))
+  - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Worksheets))

@@ -9,6 +9,6 @@ The following document details the design of the core features for conducting ob
 - Success Metrics
   - [Quantitative Success Metrics & Telemetry Events ](https://github.com/shiksha-platform/shiksha-community/wiki/Quantitative-Success-Metrics-or-Telemetry-Events-(Visits-&-Schools))
 - Notifications
-  - List of Notifications - *To be defined*
+  - [List of Notifications](https://github.com/shiksha-platform/shiksha-community/wiki/Notifications-List-(Schools-&-Visits))
 - Use Cases (to be enabled later)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(to-be-enabled-later)-(Visits))

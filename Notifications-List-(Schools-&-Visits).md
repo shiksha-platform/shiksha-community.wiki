@@ -37,6 +37,15 @@
 * **Action** - If they click yes, take them to full selected teacher screen
 
 ## C. Monitor Persona
+
+### . Start Visit
+* **Trigger** - Do you want to know more about the school before you start your visit?
+* **Content** - 
+   - Reminder: Do you want to know more about the school before you start your visit?
+   - क्या आप अपनी विज़िट शुरू करने से पहले स्कूल के बारे में जानना चाहते हैं?
+* **Action** - If they click yes, take them to full selected teacher screen
+
+### 1. Start Visit
 * **Trigger** - Do you want to know more about the school before you start your visit?
 * **Content** - 
    - Reminder: Do you want to know more about the school before you start your visit?

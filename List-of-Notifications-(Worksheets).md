@@ -29,8 +29,8 @@
 * **Trigger** - When someone comments on a worksheet
 * **Content** - 
    - Reminder: If one comment is there:
-     - <X> commented on your worksheet <Y>
-     - <X> ने आपकी वर्कशीट <Y> पर कमेंट किया।
+     -  <X> commented on your worksheet <Y>
+     -  <X> ने आपकी वर्कशीट <Y> पर कमेंट किया।
    - If more than one comments are there:
      - <X> and <2> others commented on your worksheet <Y>
      - <X> और <2> अन्य लोगों ने आपकी वर्कशीट <Y> पर कमेंट किया।

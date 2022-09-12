@@ -15,29 +15,24 @@
 
 ### 1. Likes on Published Worksheet:
 * **Trigger** - When someone likes a worksheet
-* **Content** - Reminder: If one like is there:
-
-               <X> liked your worksheet <Y>.
-
-               <X> ने आपकी वर्कशीट <Y> को लाइक किया।
+* **Content** - Reminder: If one like is there: 
+                - <X> liked your worksheet <Y>.
+                - <X> ने आपकी वर्कशीट <Y> को लाइक किया।
 
               - If more than one likes are there:
-
-               <X> and <2> others liked your worksheet <Y>.
-
-               <X> और <2> अन्य लोगों ने आपकी वर्कशीट <Y> को लाइक किया।
+                - <X> and <2> others liked your worksheet <Y>.
+                - <X> और <2> अन्य लोगों ने आपकी वर्कशीट <Y> को लाइक किया।
 
 * **Action** - Page with number of likes on the worksheet <Y>
 
 ### 2. Comments on Published Worksheet:
 * **Trigger** - When someone comments on a worksheet
 * **Content** - 
-   `- Reminder: If one comment is there: `
-     `<X> commented on your worksheet <Y>`
-     `<X> ने आपकी वर्कशीट <Y> पर कमेंट किया।`
-   `- If more than one comments are there:`
-     `<X> and <2> others commented on your worksheet <Y>`
-
-     `<X> और <2> अन्य लोगों ने आपकी वर्कशीट <Y> पर कमेंट किया।`
+   - Reminder: If one comment is there:
+     - <X> commented on your worksheet <Y>
+     - <X> ने आपकी वर्कशीट <Y> पर कमेंट किया।
+   - If more than one comments are there:
+     - <X> and <2> others commented on your worksheet <Y>
+     - <X> और <2> अन्य लोगों ने आपकी वर्कशीट <Y> पर कमेंट किया।
 
 * **Action** - Page with comments on the worksheet <Y>

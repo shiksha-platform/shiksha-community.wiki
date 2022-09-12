@@ -14,16 +14,16 @@
 * Maximum used sort option while exploring worksheets
 * Maximum used value of a filter while creating worksheets
 
-4. Teachers spend an average of X minutes to look at a worksheet that they need
+**4. Teachers spend an average of X minutes to look at a worksheet that they need**
 * Duration of looking at a worksheet - Start & End time on worksheet pages
 
-5. X teachers are auto-generating worksheets whereas Y teachers are creating them manually
+**5. X teachers are auto-generating worksheets whereas Y teachers are creating them manually**
 * Clicks on ‘Auto Generate’
 * Clicks on ’Search Questions’
 * Dropouts on ‘Auto Generate’ page
 * Dropouts on ‘Add Questions’ page while creating worksheet
 
-6. It takes X minutes to auto-generate a worksheet while Y minutes to create a worksheet manually
+**6. It takes X minutes to auto-generate a worksheet while Y minutes to create a worksheet manually**
 * Start time of auto generate
 * End time of auto generate
 * Start time of search questions

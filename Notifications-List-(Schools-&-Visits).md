@@ -1,4 +1,4 @@
-# Templatised Notifications (SMS / WhatsApp)
+# In-App Notifications 
 
 ## A. Both Mentor & Monitor Personas
 
@@ -9,13 +9,25 @@
    - ध्यान दें: आपने आज कोई विज़िट शुरू नहीं की है। क्या आप अभी एक नई विज़िट शुरू करना चाहते हैं?
 * **Action** - My Visits first screen 
 
-### 2. Absenteeism of a student
+### 2. Start Visit
 * **Trigger** - Reminder to complete your visits 7 days before the target date (which would be month end) (if not done till then)
 * **Content** - 
    - Reminder: <7 days> left to complete the target visits of the month <X>. Complete it by the <target date>!
    - ध्यान दें: <X> महीने की लक्षित/निर्धारित विज़िट को पूरा करने के लिए <7 दिन> शेष हैं। इसे <सबमिशन तिथि> तक सबमिट करें!
 * **Action** - Recommended list of visits screen 
 
+### 3. Start Visit
+* **Trigger** - Reminder to complete your visits 2 days before the target date (which would be month end) (if not done till then) 
+* **Content** - 
+   - Reminder: <2 days> left to complete the target visits of the month <X>. Complete it by the <target date>!
+   - ध्यान दें: ध्यान दें: <X> महीने की लक्षित/निर्धारित विज़िट को पूरा करने के लिए <2 दिन> शेष हैं। इसे <सबमिशन तिथि> तक सबमिट करें!
+* **Action** - Recommended list of visits screen 
+
 ## B. Mentor Persona
+* **Trigger** - Do you want to know more about the teacher before you start your visit?
+* **Content** - क्या आप अपनी विज़िट शुरू करने से पहले स्कूल के बारे में जानना चाहते हैं?
+   - Reminder: Do you want to know more about the teacher before you start your visit?
+   - क्या आप अपनी विज़िट शुरू करने से पहले स्कूल के बारे में जानना चाहते हैं?
+* **Action** - If they click yes, take them to full selected teacher screen
 
 ## C. Monitor Persona

@@ -6,7 +6,6 @@ The following document details the design of the core features of the module.
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Overview-of-Use-Cases-(enabled-as-of-now)-(Profile))
   - [Details](https://github.com/shiksha-platform/shiksha-community/wiki/Details-of-Use-Cases-(enabled-as-of-now)-(My-Profile))
   - [Admin Configurations](https://github.com/shiksha-platform/shiksha-community/wiki/List-of-Admin-Configurations-(enabled-as-of-now)-(Profile))
-- Notifications
-  - List of Notifications - *To be defined*
+
 - Use Cases (to be enabled later)
   - [Overview](https://github.com/shiksha-platform/shiksha-community/wiki/Use-Cases-(to-be-enabled-later)-(Profile))

@@ -12,7 +12,7 @@
 ### 2. Start Visit
 * **Trigger** - Reminder to complete your visits 7 days before the target date (which would be month end) (if not done till then)
 * **Content** - 
-   - Reminder: <7 days> left to complete the target visits of the month <X>. Complete it by the <target date>!
+   - Reminder: <7 days> left to complete the target visits of the month <X>. Complete it by the < target date >!
    - ध्यान दें: <X> महीने की लक्षित/निर्धारित विज़िट को पूरा करने के लिए <7 दिन> शेष हैं। इसे <सबमिशन तिथि> तक सबमिट करें!
 * **Action** - Recommended list of visits screen 
 

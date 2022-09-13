@@ -23,10 +23,10 @@ Shiksha aims to develop 19 modules and 5 reference apps across the five user per
 [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Lesson-Plan-Module) | Technical Documentation | Repo | Demo Video 
 
 ## 7. Schools Module
-[Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module) | Technical Documentation | Repo | Demo Video
+[Product Detailing Requirement ](https://github.com/shiksha-platform/shiksha-community/wiki/My-Schools-Module) | [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(School-&-Visits)) | Repo | Demo Video
 
 ## 8. Visits Module
-[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | Technical Documentation | Repo | Demo Video
+[Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/Visits-Module) | [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(School-&-Visits)) | Repo | Demo Video
 
 ## 9. Profile Module
 [Product Detailing Requirement](https://github.com/shiksha-platform/shiksha-community/wiki/My-Profile-Module)| [Technical Documentation](https://github.com/shiksha-platform/shiksha-community/wiki/Technical-Documentation-(Profile)) | Repo | Demo Video

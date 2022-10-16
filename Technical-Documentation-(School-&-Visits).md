@@ -1,11 +1,41 @@
 # Visits and Schools
 
-## Pre-requisites 🎯
-* **Attendance Module** for Attendance Report.
-* **Assessment Module** for Assessment Report.
-* [Enketo](https://github.com/SakshamHaryana-SE/enketo#readme) lego block for the collection of Question data.
 
-## Flow 📜
+
+## 1. Pre-requisites 🎯
+* **Attendance Module** for Attendance Report.
+```bash
+# To start the Attendance Module:
+ cd packages/attendance
+ yarn start
+```
+* **Assessment Module** for Assessment Report.
+```bash
+# To start the Attendance Module:
+ cd packages/assessments
+ yarn start
+```
+* [Enketo](https://github.com/SakshamHaryana-SE/enketo#readme) lego block for the collection of Question data.
+```bash
+# To start the Enketo:
+cd enketo-express
+docker run --name enketo-redis-main -p 6379:6379 -d redis
+docker run --name enketo-redis-cache -p 6380:6379 -d redis
+npm install
+npm i -g grunt
+grunt develop
+```
+
+## 2. Run it :checkered_flag:
+```bash
+ cd packages/visits
+ yarn start
+ cd packages/schools
+ yarn start
+```
+It will run on the ports 3011 and 3012 respectively.
+
+## 3. Flow 📜
 
 <p>
 <img src="https://user-images.githubusercontent.com/56133783/189835208-b2eaa8ee-5c68-4f26-91cf-812683e79ef2.png" height="500px">
@@ -22,7 +52,7 @@
 </p>
 
 
-## Assumptions 💭
+## 4. Assumptions 💭
 
 * The maximum length for any load more button is kept as 2. 
 * Schools module will need a `schoolId` and school should be allocated to the mentor in case of a mentor role.

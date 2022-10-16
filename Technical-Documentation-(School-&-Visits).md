@@ -58,3 +58,11 @@ It will run on the ports 3011 and 3012 respectively.
 * Schools module will need a `schoolId` and school should be allocated to the mentor in case of a mentor role.
 * Check at the front end, it will not display data of any school id and will give an error message
 * In mentor, we can add data of teacher and school Id which do not belong to each other.
+
+## 5. To do
+- [ ] Need to add proper data for all the schools and visits.
+- [ ] Deployment of Enketo forms needs to be done.
+- [ ] Admin view of creating visits is required.
+- [ ] Past Visit Details screen needs to be developed.
+- [ ] 2 or 3 Admin configurations linkage is required at the frontend.
+- [ ] Telemetry needs to be implemented.
